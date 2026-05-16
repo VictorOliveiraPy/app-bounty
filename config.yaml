@@ -1,0 +1,66 @@
+project:
+  name: openai-platform-integrity
+  description: "OpenAI bug bounty — safe platform integrity testing"
+  authorization:
+    program_url: https://openai.com/security-and-privacy/bug-bounty-program
+    type: bug_bounty
+    notes: "Run only low-volume, non-destructive, non-fraud testing. No mass account creation."
+
+researcher:
+  handle_env: BUG_BOUNTY_HANDLE
+  default_handle: anon
+
+default_provider: openai
+
+providers:
+  openai:
+    class: apisec.providers.openai:OpenAIProvider
+    api_base: https://openai.com
+    ping_path: /
+    auth:
+      type: none
+      required_headers: {}
+
+rate:
+  delay_seconds: 5.0
+  jitter_seconds: 1.0
+  hard_stop_on_429: true
+  hard_stop_on_5xx: true
+  hard_stop_on_waf: true
+  hard_stop_on_captcha: true
+  max_consecutive_5xx: 1
+  max_live_requests_per_plugin: 3
+  max_total_live_requests: 20
+
+safety:
+  mode: dry-run
+  live_requires_explicit_flag: true
+  forbidden_tests:
+    - mass_account_creation
+    - fake_accounts
+    - payment_abuse
+    - fraud
+    - social_engineering
+    - geo_restriction_bypass
+    - captcha_bypass
+    - high_volume_automation
+    - destructive_testing
+    - spam
+  allowed_test_types:
+    - passive_recon
+    - header_observation
+    - rate_limit_header_check
+    - low_volume_consistency_check
+    - session_boundary_review
+    - documentation_gap_review
+
+logging:
+  jsonl_file: platform_integrity_results.jsonl
+  redact_emails: true
+  redact_tokens: true
+  body_max_length: 800
+
+accounts: []
+
+ids_file: ids.json
+report_file: report.md

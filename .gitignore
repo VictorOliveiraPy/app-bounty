@@ -1,0 +1,35 @@
+# Tokens and IDs — NEVER commit. They are credentials.
+.tokens*.json
+ids.json
+.env
+
+# Logs and generated reports
+bac_results.jsonl
+report.md
+api_report.json
+api_report.html
+web_scan_results.json
+web_report.md
+web_report.html
+audit_results.json
+audit_report.md
+audit_report.html
+audit_diff.json
+audit_diff.md
+audit_bugcrowd.md
+audit_hackerone.md
+report_bundles/
+gui_runs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Windows/WSL download metadata
+*:Zone.Identifier

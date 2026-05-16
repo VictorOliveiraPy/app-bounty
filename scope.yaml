@@ -1,0 +1,31 @@
+# apisec authorization scope
+#
+# Set authorized: true only for assets you own or are explicitly allowed to test.
+# Keep this file narrow. Do not add wildcards unless the program scope says so.
+
+name: etsy-reference-and-local-dev
+authorized: true
+
+allowed_hosts:
+  - api.etsy.com
+  - www.etsy.com
+  - etsy.com
+  - localhost
+  - 127.0.0.1
+  - ::1
+
+forbidden_paths:
+  - /admin
+  - /logout
+  - /delete
+  - /account/delete
+  - /billing
+  - /payments
+
+request_budget:
+  default: 4
+  web_scan: 8
+  api_live: 8
+  discovery: 20
+  provider_ping: 2
+  auth: 4

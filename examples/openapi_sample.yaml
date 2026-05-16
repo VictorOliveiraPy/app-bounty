@@ -1,0 +1,49 @@
+openapi: 3.0.3
+info:
+  title: apisec passive import sample
+  version: "1.0"
+servers:
+  - url: https://api.example.test
+security:
+  - bearerAuth: []
+paths:
+  /users/{user_id}:
+    parameters:
+      - name: user_id
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      operationId: getUser
+      tags: [users]
+      responses:
+        "200":
+          description: ok
+        "401":
+          description: auth required
+  /admin/users:
+    post:
+      operationId: createAdminUser
+      tags: [admin]
+      security: []
+      requestBody:
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email:
+                  type: string
+                role:
+                  type: string
+                is_admin:
+                  type: boolean
+      responses:
+        "201":
+          description: created
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer

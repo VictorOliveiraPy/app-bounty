@@ -1,0 +1,2287 @@
+{
+  "target": "arc-testnet-rpc",
+  "generated_at": "2026-05-16T00:57:36.833851+00:00",
+  "expected_chain_id": 5042002,
+  "endpoints": [
+    "https://rpc.drpc.testnet.arc.network",
+    "https://rpc.quicknode.testnet.arc.network",
+    "https://rpc.blockdaemon.testnet.arc.network",
+    "https://rpc.testnet.arc.network"
+  ],
+  "exact_block_number": 42421628,
+  "comparison_blocks": [
+    42421628,
+    42421627,
+    42421620
+  ],
+  "endpoint_summaries": [
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "reachable": true,
+      "chain_id": 5042002,
+      "net_version": "5042002",
+      "latest_block": 42421628,
+      "client_version": "Geth/v10.0.0/drpc",
+      "modules": {},
+      "accounts": [],
+      "sampled_blocks": [
+        42421514,
+        42421611,
+        42421628
+      ],
+      "comparison_hashes": {
+        "42421628": "0x2fae8b8fdb4c2fbe46143be649af311e6b05c284d7d6a04497fb8e79e6050c65",
+        "42421627": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "42421620": "0x8e6fd98d7f97e98c2647cf82f0e837cfd98150be40b1270f7678badcbefb72fa"
+      },
+      "exact_block_hash": "0x2fae8b8fdb4c2fbe46143be649af311e6b05c284d7d6a04497fb8e79e6050c65",
+      "exact_block_number": 42421628,
+      "errors": [
+        "rpc_modules: {'message': 'method is not available', 'code': -32601}",
+        "eth_getBalance: {'message': 'json: cannot unmarshal hex string of odd length into Go value of type common.Address', 'code': -32601}"
+      ]
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "reachable": true,
+      "chain_id": 5042002,
+      "net_version": "5042002",
+      "latest_block": 42421630,
+      "client_version": "reth/v1.11.3-2b7bd5e/x86_64-unknown-linux-gnu",
+      "modules": {
+        "admin": "1.0",
+        "debug": "1.0",
+        "txpool": "1.0",
+        "trace": "1.0",
+        "rpc": "1.0",
+        "net": "1.0",
+        "web3": "1.0",
+        "eth": "1.0"
+      },
+      "accounts": [],
+      "sampled_blocks": [
+        42421533,
+        42421615,
+        42421630
+      ],
+      "comparison_hashes": {
+        "42421628": "0x2fae8b8fdb4c2fbe46143be649af311e6b05c284d7d6a04497fb8e79e6050c65",
+        "42421627": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "42421620": "0x8e6fd98d7f97e98c2647cf82f0e837cfd98150be40b1270f7678badcbefb72fa"
+      },
+      "exact_block_hash": "0x2fae8b8fdb4c2fbe46143be649af311e6b05c284d7d6a04497fb8e79e6050c65",
+      "exact_block_number": 42421628,
+      "errors": [
+        "eth_getBalance: {'code': -32602, 'message': 'Invalid params', 'data': 'odd number of digits at line 1 column 5'}",
+        "admin_nodeInfo: {'code': -32604, 'message': 'this request method is not supported'}",
+        "admin_peers: {'code': -32604, 'message': 'this request method is not supported'}",
+        "debug_traceTransaction: {'code': -32001, 'message': 'transaction not found'}",
+        "txpool_status: {'code': -32604, 'message': 'this request method is not supported'}"
+      ]
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "reachable": true,
+      "chain_id": 5042002,
+      "net_version": "5042002",
+      "latest_block": 42421633,
+      "client_version": "reth/v1.11.3-2b7bd5e/x86_64-unknown-linux-gnu",
+      "modules": {},
+      "accounts": [],
+      "sampled_blocks": [
+        42421557,
+        42421619,
+        42421633
+      ],
+      "comparison_hashes": {
+        "42421628": "0x2fae8b8fdb4c2fbe46143be649af311e6b05c284d7d6a04497fb8e79e6050c65",
+        "42421627": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "42421620": "0x8e6fd98d7f97e98c2647cf82f0e837cfd98150be40b1270f7678badcbefb72fa"
+      },
+      "exact_block_hash": "0x2fae8b8fdb4c2fbe46143be649af311e6b05c284d7d6a04497fb8e79e6050c65",
+      "exact_block_number": 42421628,
+      "errors": [
+        "rpc_modules: {'code': -32003, 'message': 'Request method filtered'}",
+        "eth_getBalance: {'code': -32602, 'message': 'Invalid params', 'data': 'odd number of digits at line 1 column 5'}"
+      ]
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "reachable": true,
+      "chain_id": 5042002,
+      "net_version": "5042002",
+      "latest_block": 42421634,
+      "client_version": "reth/v1.11.3-2b7bd5e/x86_64-unknown-linux-gnu",
+      "modules": {
+        "txpool": "1.0",
+        "eth": "1.0",
+        "admin": "1.0",
+        "debug": "1.0",
+        "rpc": "1.0",
+        "trace": "1.0",
+        "net": "1.0",
+        "web3": "1.0"
+      },
+      "accounts": [],
+      "sampled_blocks": [
+        42421585,
+        42421622,
+        42421634
+      ],
+      "comparison_hashes": {
+        "42421628": "0x2fae8b8fdb4c2fbe46143be649af311e6b05c284d7d6a04497fb8e79e6050c65",
+        "42421627": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "42421620": "0x8e6fd98d7f97e98c2647cf82f0e837cfd98150be40b1270f7678badcbefb72fa"
+      },
+      "exact_block_hash": "0x2fae8b8fdb4c2fbe46143be649af311e6b05c284d7d6a04497fb8e79e6050c65",
+      "exact_block_number": 42421628,
+      "errors": [
+        "eth_getBalance: {'code': -32602, 'message': 'Invalid params', 'data': 'odd number of digits at line 1 column 5'}",
+        "admin_nodeInfo: {'code': -32604, 'message': 'this request method is not supported'}",
+        "admin_peers: {'code': -32604, 'message': 'this request method is not supported'}",
+        "debug_traceTransaction: {'code': -32001, 'message': 'transaction not found'}",
+        "txpool_status: {'code': -32604, 'message': 'this request method is not supported'}"
+      ]
+    }
+  ],
+  "calls": [
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "web3_clientVersion",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 737.9086010005267,
+      "result": "Geth/v10.0.0/drpc",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_chainId",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 625.5159010033822,
+      "result": "0x4cef52",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "net_version",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 677.2848010004964,
+      "result": "5042002",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_blockNumber",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 743.3089009973628,
+      "result": "0x2874d0a",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "latest",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 667.7142010012176,
+      "result": {
+        "hash": "0x28aaf7da3da2dfff862290c90cafe80b84a01dae9558b94d16ca99c35cbde39b",
+        "parentHash": "0x46bf4af2de343b45466fc23b2ec39886fc9ec9e8696742b3155bba6558deb1a2",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "stateRoot": "0xf3716a79eef866d4088095e027d06f86ede6359b03533aa43349799f66fc9531",
+        "transactionsRoot": "0x3283519bb0b27dcff9b7ae41c0df31e8b0955494994deb3017920dbf920cece2",
+        "receiptsRoot": "0xadbd9771b6abcfea5d85f33c6cf05027646ec5ec131ca8adf7ead7f98bcc06be",
+        "logsBloom": "0x00010040000040000000000000000000000000404001300000800010900000000000080400000200000000040000000200000081801480000408000000220000001000000006a000000000080020008001010000010000000000000000810000010020004200000002000000800008000021010010080000000400100000014000c80020000000080208008000040000404110000c0040400000000000050024020000000000000000000000000004040000002000000000000040124220002000100003001000405009000100000400400004000000100000020000000020000010000082108000008000000000400000000000000000000000040000000001",
+        "difficulty": "0x0",
+        "number": "0x2874d0c",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0x190017",
+        "timestamp": "0x6a07c07e",
+        "extraData": "0x00000004a817c800",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "baseFeePerGas": "0x4a817c800",
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+        "blobGasUsed": "0x0",
+        "excessBlobGas": "0x0",
+        "parentBeaconBlockRoot": "0x46bf4af2de343b45466fc23b2ec39886fc9ec9e8696742b3155bba6558deb1a2",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": "0xd8f",
+        "uncles": [],
+        "transactions": [
+          "0xcf6d251b53d979e00a537c0c2f20ba5ccde9494f286b48e37c9b3107d39472d8",
+          "0x9b83648a6dd3bfffad5be39f9625f35761cb2b0129f7aa104982c32354c8ef20",
+          "0xa5b445f257675a584951ce3536f854f8119edc31eb066791b9936a6e4c69981d",
+          "0x2122098c3b24d544f3f310d0ffa1138a6169def4342fc519dc1a010feaeb43e0",
+          "0x329c2793ddc4bafe09c2049e92f03653bf76f14ad3550d9c17b342436dedb903",
+          "0x360db3003c653433e84fce59af34bec11247082f331e97250fd54db7b91f568a",
+          "0xcb131687e58189970dfc6869c1b71fea289129e2791dd88d525844c429170933",
+          "0x64dd7c04c5c45000ebe6346c8acade85822ad74566fb5c430dc465ca61cf32a6",
+          "0x5f631498409fafd7b496eef80e89dcca2fe7344189fc510cdb00dbef6c544e14",
+          "0x2b355e38eaa761b6960423861913a26245800a7a1c90a564e18153ee024011e0",
+          "0x969c2dfa9b4f40b81a93f20c6c81a33b681775eabe4e9e738d4768f0cc2ecfed",
+          "0x1faa9cd66cb18d72a321e58974df4e05c69d5889f24d11ea98b495763e3f1ddc"
+        ],
+        "withdrawals": []
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_syncing",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 582.5724120004452,
+      "result": false,
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_gasPrice",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 965.8117850012786,
+      "result": "0x4a8270a40",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_accounts",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 674.7955600003479,
+      "result": [],
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "rpc_modules",
+      "params": [],
+      "ok": false,
+      "http_status": 400,
+      "latency_ms": 727.4699650006369,
+      "result": null,
+      "error": {
+        "message": "method is not available",
+        "code": -32601
+      },
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "web3_clientVersion",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1318.7742170011916,
+      "result": "reth/v1.11.3-2b7bd5e/x86_64-unknown-linux-gnu",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_chainId",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1443.923327999073,
+      "result": "0x4cef52",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "net_version",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1014.2267900009756,
+      "result": "5042002",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_blockNumber",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 858.7915759999305,
+      "result": "0x2874d1d",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "latest",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1000.5046189980931,
+      "result": {
+        "baseFeePerGas": "0x4a817c800",
+        "blobGasUsed": "0x0",
+        "difficulty": "0x0",
+        "excessBlobGas": "0x0",
+        "extraData": "0x00000004a817c800",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0x1c084f",
+        "hash": "0x210b8e5a566a9b0631b1c13a9fde448710acdd331afe14a78554516a76805fae",
+        "logsBloom": "0x20008040004001000200800200000080000000400401100000000000002000024000000400000200000000000000200200200001801000080c000000003a0020000004800113a000000020280000000001000008010000000000000080a10400010020004200000002000000800048000001080014080000800400100000014000c00008000000000200000400050000000010010c00400000008081000000048250040c0000000000040082010004000100002000000400010040004a200004081801030100000050020000100c0400000000000000100000080410000220200010080000000000010404400000000080000040020002400001050000000000",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "number": "0x2874d1f",
+        "parentBeaconBlockRoot": "0xe08414a3219ac3167def93fa3c59a09ebc919a03636a658c1557a2ca3f8b4acb",
+        "parentHash": "0xe08414a3219ac3167def93fa3c59a09ebc919a03636a658c1557a2ca3f8b4acb",
+        "receiptsRoot": "0xf97c687c2c3cb1419f11c516663e2f8680202d1d35f74f6cdb4ca1d79ca79731",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "size": "0x15ff",
+        "stateRoot": "0x87130a1724fb6a54906fe8630a3db505e03dff14292dad19f3ed9e2f02bff716",
+        "timestamp": "0x6a07c088",
+        "transactions": [
+          "0x68a0a44724d64af9f1c42ec15b20f23852a0420d1f3ed8e3b96de4a5bd919be4",
+          "0x35f684fea91714d00a446cd48d7160c41c5d85cc2741eb4adb614d30b959025c",
+          "0x2f45b27998995153692cb42f35d7afcea9a2d66aa937097f02fe3ad11beeb1e4",
+          "0xe327293d8de5a80abb46389b0d0882970681f8e4d0680f06df9419b0e86069a5",
+          "0xddf67de93677e5038d707b6c133041539fec8462ae25545b59feb5c377b2e44a",
+          "0x392e92beca86ab26e8359588b88a1113f3af4b076945a7558203664840e5aafa",
+          "0x70910cbe5bdcb26231f4d28d997f7d257e5e54a6536de34dbd0f82dd5726ef87",
+          "0x7da3b5d5d26feaf5fcc19f48e4c53179738a0825a7d4fc168d48c6e1b8b1d001",
+          "0x1593ef74e303c7a032f09aef9e947a9aa68edebeae846889d60061160f660733",
+          "0xade3571e3953b5068c0fc1ff3105ac6dd093b7a34c79aa47b5c1a529e6d386cb",
+          "0x301ae0174c0879201b4cce72f63fdc1eb7151719ed5bb1cf58daad358e229a9f",
+          "0x21b9351c5f97649a8d1ad1f280d24e41c21a433ca79dc17afb740d454539badc",
+          "0xa8c0d82962909b52aaea1c550967ef3608841965fe54f53793569257d34b3e1c",
+          "0xb770ec76982fe418881e9d0be01068f7c6c56cb8a281ee7a99cd5446e6b3e9ba",
+          "0x4354b7a390a2a35f3cdf3aa6f6401132fa905b8fd199414aba746fe82862d3d2",
+          "0x17dc0d682f3c0dccbad99fbfadcdf3a1d9fbaf564f46fdc368342b1b18f6483e",
+          "0x450968d4999fdddd781e05941f75c7c07c0c9fe0ce6f9222bd5ee0554645fc66"
+        ],
+        "transactionsRoot": "0x24e2451c34379f76ed056c13815f9bc3c381b1a8f2dc47135c28da6f01ac9912",
+        "uncles": [],
+        "withdrawals": [],
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421"
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_syncing",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1198.783623000054,
+      "result": false,
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_gasPrice",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1025.1580200019816,
+      "result": "0x4a8270a40",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_accounts",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 937.0238189985685,
+      "result": [],
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "rpc_modules",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1037.148421000893,
+      "result": {
+        "admin": "1.0",
+        "debug": "1.0",
+        "txpool": "1.0",
+        "trace": "1.0",
+        "rpc": "1.0",
+        "net": "1.0",
+        "web3": "1.0",
+        "eth": "1.0"
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "web3_clientVersion",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1315.4329259996302,
+      "result": "reth/v1.11.3-2b7bd5e/x86_64-unknown-linux-gnu",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_chainId",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1476.1023219980416,
+      "result": "0x4cef52",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "net_version",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1562.3520160006592,
+      "result": "5042002",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_blockNumber",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1553.8556160026928,
+      "result": "0x2874d35",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "latest",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1346.00961400065,
+      "result": {
+        "hash": "0x6c18d3bfcf89c249511799716a8a03cc23f73a6b39ea8a6271c5419330c43fc9",
+        "parentHash": "0x6358cd06776af85f5fc936ab074eb16ee17a61d1cabb6f450d03b7c91bd28dfa",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "stateRoot": "0xa1659d197124707fea583f31be377c1609b55bea60619fc3aee253a70f14a4fc",
+        "transactionsRoot": "0x61c7ccdaf411526b50b574a012e5ecd22f88214659230c413318ecffbd560fa5",
+        "receiptsRoot": "0x1d256018de940ef7f5d36114042af4be1135c425143fa3af65643c9263a4bd4c",
+        "logsBloom": "0x01028044840000000200000400000000090006408001180800000000000000000002004000100200000000000000010a00008400800080028c00000000a200000800000000028000000002080000020081010000050100000002000020010000010020000201800002000080800408000000000811088000000000108000015100c00400404000280000000000010810010500000c004010000000810501000602000000800084000004000100018400000008200008840000004000c2000011084000030800000050000001100800000180000400001000000000000404200000100000000000010100080001000020800040000000000000480e0001000402",
+        "difficulty": "0x0",
+        "number": "0x2874d37",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0x133c18",
+        "timestamp": "0x6a07c094",
+        "extraData": "0x00000004a817c800",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "baseFeePerGas": "0x4a817c800",
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+        "blobGasUsed": "0x0",
+        "excessBlobGas": "0x0",
+        "parentBeaconBlockRoot": "0x6358cd06776af85f5fc936ab074eb16ee17a61d1cabb6f450d03b7c91bd28dfa",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": "0xddd",
+        "uncles": [],
+        "transactions": [
+          "0x97e7f2abed4f2620501ec65b53dbe79d9660709f1a6c8ff9138e816e2a66ae9a",
+          "0x1d711bea6060106acf11b69aa251df7bc01d92cb3f75cefbba8b528f2e3ccaff",
+          "0xa8a3bb10141bf584da24c962342162312cfc5534ea1ef46dfcbf6d8d32353286",
+          "0x68b99d635ee2e28624735ccd3e70581dbc8146f4b56922e622c35dfb9f6471b3",
+          "0xcfbced7f3cf45300fe02b256e55fe379f3563176d946934b3329d9f3889145c5",
+          "0xbff623079acd061b86a9700de2625d794b2c20d88c92df0ed426a74b5ab1f9c9",
+          "0x88e6902b65652be0d661663ab34b3bc69422c89a5132f5f13290d155d809ff36",
+          "0xa3d5a9df1dea711d824983a6f0452561f490da429dd5d242812bd42b51f852f5",
+          "0x13fc8af4847d9d2b1c35aaae4f54b87de35112092235132c8dec333db788ab59",
+          "0xb5737a440d860b5776bf2964128bc90de8266f3091d816106c795ce17e3509d3",
+          "0xfa5bbc13ad28d746ccdf12617ffbbcd49687dcb5584ceab064e64f9c26708272",
+          "0x4baebcc9c2b63214c11f23b08566ccd798ed501cb912318e980b040f1c46b525",
+          "0x932723b18db3fa1da435595870fda92420148f088059c93172082084cf7052c1",
+          "0xf0792c1a6c437974876a8a834c74689a7e41147a20ca57a18bd147d1327aad1e"
+        ],
+        "withdrawals": []
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_syncing",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1617.4943170008191,
+      "result": false,
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_gasPrice",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1548.6103180010105,
+      "result": "0x4a8270a40",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_accounts",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 2225.9921270015184,
+      "result": [],
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "rpc_modules",
+      "params": [],
+      "ok": false,
+      "http_status": 403,
+      "latency_ms": 1544.3771179998294,
+      "result": null,
+      "error": {
+        "code": -32003,
+        "message": "Request method filtered"
+      },
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "web3_clientVersion",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1458.7977170012891,
+      "result": "reth/v1.11.3-2b7bd5e/x86_64-unknown-linux-gnu",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_chainId",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1146.1794130009366,
+      "result": "0x4cef52",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "net_version",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1049.9179949983954,
+      "result": "5042002",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_blockNumber",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1271.3505169995187,
+      "result": "0x2874d51",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "latest",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1567.866042998503,
+      "result": {
+        "baseFeePerGas": "0x4a817c800",
+        "blobGasUsed": "0x0",
+        "difficulty": "0x0",
+        "excessBlobGas": "0x0",
+        "extraData": "0x00000004a817c800",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0x183659",
+        "hash": "0x92f50e9ebf7037c7552feae329e736e7e477672ac1c2e9ba53164576dc870d4c",
+        "logsBloom": "0x100180400005500002001000002000000100104c00011000044000020020440000080000002002000002000500400002403000a0800980000408220004220020000006000082900000000008000002a0010000022100000004000000a0010800010020102a000200020000018008481000000000100800c080c000100000014020c00208000010001000040440000002400000010c00401000010009800000240200000400002000004000000101840409000020000004000000c3004a00081200680007000000005401000010082088002041000012100000080010040221240010020400000040000000000803400080000040040802410000060000120062",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "number": "0x2874d54",
+        "parentBeaconBlockRoot": "0x594a6268c76a20782cc6dd39a362f092e0249ef919bb1121c6fb98ae1db0da79",
+        "parentHash": "0x594a6268c76a20782cc6dd39a362f092e0249ef919bb1121c6fb98ae1db0da79",
+        "receiptsRoot": "0x76cc4a5176c494c413cf25c6cd92549b833548a4ebcd87023ee496b116061338",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "size": "0x20ae",
+        "stateRoot": "0x3ac36f084ed80bf0c62ca1a1ec001ddc06c12dbd9be95268b6e823ae98ceeaf8",
+        "timestamp": "0x6a07c0a3",
+        "transactions": [
+          "0xaf7c012d3725131bbdbc14d3bff51a8539b7e15534d341f083ab02d7c619e95f",
+          "0x3161e375e482a83a44f383e5d44e4665b7a422f1ef02a246b696087cfb56e3f9",
+          "0x224edab2b0a34ae68aa7f34f31c394a622eb182abb7f24b1d8536e95c684a8d2",
+          "0x8e37265d72e4776bc65507e2215b82f9a49e9d978a99ab875ef3724893065272",
+          "0x808dfac9b8095c9c9a7164146b47497ed4472600241bf1cf9a6364b30e809736",
+          "0x827770932770ede0fd0477cbf1bbe0b3e21ea5005848b6a8e2df3ec20354abe2",
+          "0x988839549439a370bb233e98346763fc9e09e005cfce2be3adf1569c780154f6",
+          "0xf103f1d2264e88948f29ec42fe2a89a453ec6568c116b77d6e9214cf2dfa4530",
+          "0x501388703a2adeb1e7506625fa6b96070ef188ad87426ab278854b6d2442c189",
+          "0x3a77e4e33d79a5b6d6c6ef4ccdcaf4a241d5f4856b2f2b82af1d0193a78ca012",
+          "0x4b53f95afb30e06d8bbf0359b23aeac773dc37065e8f60bc41bee4fd6c927d1f",
+          "0x1fcf93c49c3d64b869d3a60fa193a9c7f1d596695386800da5df87094b6331c1",
+          "0x3ee410ad7044f8dc79d718b22f3f28ed0be3ae02654edbe3aa70bbe78b662759",
+          "0x30a8d2e18e55ddfb7d969eef3de0c94f121f88652a29dda565bd37ecce1cee8c",
+          "0x7e066fe4dd4d0453e5427d294347b491371e8f0bdde1f83405f7cbc2f7c54667",
+          "0xe343750908069f4d25f8e60a83aa26001cf6365c5c79efa361a7524a68590e5b",
+          "0x8846227008aba608665fd8b06a6907d366ef9686070ea42f345f2819010236b9",
+          "0x66c06a49922c2a9e3c64462666407157bcc872f5550ef0d548ed87948e5d8ad6",
+          "0x5f2e92d68bcb06cc241caeded78488a4a562e9dc4e3ec0eac8ffa19ad0f6e63a",
+          "0x83aea7d82ea4704164f20abaa3b7a6ded1812e417ea5053981da3b23d333bca9",
+          "0xd6f78c89650a39e3717b443e0faf854521b10c7e378631e19173529b8eff68d1",
+          "0xdbf88a9bd2a5d4ff8488f77f08c5b776fd619f33c45f978d769833aaa51a5d49"
+        ],
+        "transactionsRoot": "0xf39e257540870cf0a7cf24169e210ac093f6c742e4b59a6260540384ea79ebec",
+        "uncles": [],
+        "withdrawals": [],
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421"
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_syncing",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1488.7629360018764,
+      "result": false,
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_gasPrice",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1913.3306740004627,
+      "result": "0x4a8270a40",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_accounts",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 2753.911595998943,
+      "result": [],
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "rpc_modules",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1560.3081919980468,
+      "result": {
+        "txpool": "1.0",
+        "eth": "1.0",
+        "admin": "1.0",
+        "debug": "1.0",
+        "rpc": "1.0",
+        "trace": "1.0",
+        "net": "1.0",
+        "web3": "1.0"
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_blockNumber",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1082.7996939988225,
+      "result": "0x2874d6b",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_blockNumber",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 2148.7464439996984,
+      "result": "0x2874d6f",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_blockNumber",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1997.0619039995654,
+      "result": "0x2874d73",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_blockNumber",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1141.2569739986793,
+      "result": "0x2874d76",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_blockNumber",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1031.7183650004154,
+      "result": "0x2874d7c",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_blockNumber",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 923.9461239994853,
+      "result": "0x2874d7e",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_blockNumber",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1234.7666310015484,
+      "result": "0x2874d81",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_blockNumber",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 508.4075480008323,
+      "result": "0x2874d82",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0x2874d7c",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 919.2760250007268,
+      "result": {
+        "hash": "0x2fae8b8fdb4c2fbe46143be649af311e6b05c284d7d6a04497fb8e79e6050c65",
+        "parentHash": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "stateRoot": "0xd1313006e6047f0ce9d16a3c03ae2840f4ca1f5790057de9701c9648d572ae28",
+        "transactionsRoot": "0x0fe804640c0a8ef573425a081eeaf0a3c7ff8c50be5bee375ddfbba122b99027",
+        "receiptsRoot": "0x5fc1622d860a35630d9123b02dd219f8083c441a5e34beabed2740b53a3475f7",
+        "logsBloom": "0x81008060040040000200000400000000080002400001104000000000000000800000000000000204000000040000100200408000a000002004000080002200000000040000838004000000080000000007400001010000000000002000010000010020000200400002000000802048000000000010080000000000100000016000c00008000080000000000000010000400000000c0040080400010001000004021004000000040000040000000004000000002000000400000040004200000008000003000000005000000010080000000000000000100000200090000020200010000000000000200000400000020888000040000001000000040000004000",
+        "difficulty": "0x0",
+        "number": "0x2874d7c",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0xeeaf7",
+        "timestamp": "0x6a07c0b7",
+        "extraData": "0x00000004a817c800",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "baseFeePerGas": "0x4a817c800",
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+        "blobGasUsed": "0x0",
+        "excessBlobGas": "0x0",
+        "parentBeaconBlockRoot": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": "0xd30",
+        "uncles": [],
+        "transactions": [
+          "0x97164e70acf0ef6b7f45f6e3a6bf23708d496cdf04d546c599390bd5413d4268",
+          "0xfde60595defb0f73c8a8e2d21e00746d3ffdf2d6a9f79464317add1b132e74fc",
+          "0x833da37591b497613ea73922fa1686d0db0a8324a95977613106b42bf2aa37d6",
+          "0x596abc17cfd13215142340adf9fe9a1143acfe60663d24cd5c5402e7210f3726",
+          "0x9092608e2a1702ecb6b7062c9cb7e63e1630b361494111a8e79cc01232bd6540",
+          "0x71a6f2b74e5797d41f688df4429103a83c2d32271d3a77c36df9f6b7fff6cc2a",
+          "0xd058bc3ea68d8478c8510b28f2b556a0daedc3949b9ee8982472647a08e97d1f",
+          "0xa3e3754fde245cfafbc7b78d2cfdb2d6f23fb0a60cdac71a9bae428a32ed214c",
+          "0xeb7fedce336cfdcf43ffb986d146357b260db52941846cb5fc4a8c70b669df32",
+          "0xe28c75ac98e021497cd5e1f37905098352270072bc30656d28d6aa3cf79d3348",
+          "0xe145da688cb4ab556fac000eac4719497e77efc121b6c08c5f6677012e9a7043",
+          "0xc93ae1ac02c2e537ff3deee7b5ea98c8472971e89745e389343a71e74919147a",
+          "0xeb890c382380666f666ba60f7f0b3db22cfffd68081721460ba9e3bb2cae8725"
+        ],
+        "withdrawals": []
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0x2874d7c",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1009.9063980014762,
+      "result": {
+        "baseFeePerGas": "0x4a817c800",
+        "blobGasUsed": "0x0",
+        "difficulty": "0x0",
+        "excessBlobGas": "0x0",
+        "extraData": "0x00000004a817c800",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0xeeaf7",
+        "hash": "0x2fae8b8fdb4c2fbe46143be649af311e6b05c284d7d6a04497fb8e79e6050c65",
+        "logsBloom": "0x81008060040040000200000400000000080002400001104000000000000000800000000000000204000000040000100200408000a000002004000080002200000000040000838004000000080000000007400001010000000000002000010000010020000200400002000000802048000000000010080000000000100000016000c00008000080000000000000010000400000000c0040080400010001000004021004000000040000040000000004000000002000000400000040004200000008000003000000005000000010080000000000000000100000200090000020200010000000000000200000400000020888000040000001000000040000004000",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "number": "0x2874d7c",
+        "parentBeaconBlockRoot": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "parentHash": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "receiptsRoot": "0x5fc1622d860a35630d9123b02dd219f8083c441a5e34beabed2740b53a3475f7",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "size": "0xd30",
+        "stateRoot": "0xd1313006e6047f0ce9d16a3c03ae2840f4ca1f5790057de9701c9648d572ae28",
+        "timestamp": "0x6a07c0b7",
+        "transactions": [
+          "0x97164e70acf0ef6b7f45f6e3a6bf23708d496cdf04d546c599390bd5413d4268",
+          "0xfde60595defb0f73c8a8e2d21e00746d3ffdf2d6a9f79464317add1b132e74fc",
+          "0x833da37591b497613ea73922fa1686d0db0a8324a95977613106b42bf2aa37d6",
+          "0x596abc17cfd13215142340adf9fe9a1143acfe60663d24cd5c5402e7210f3726",
+          "0x9092608e2a1702ecb6b7062c9cb7e63e1630b361494111a8e79cc01232bd6540",
+          "0x71a6f2b74e5797d41f688df4429103a83c2d32271d3a77c36df9f6b7fff6cc2a",
+          "0xd058bc3ea68d8478c8510b28f2b556a0daedc3949b9ee8982472647a08e97d1f",
+          "0xa3e3754fde245cfafbc7b78d2cfdb2d6f23fb0a60cdac71a9bae428a32ed214c",
+          "0xeb7fedce336cfdcf43ffb986d146357b260db52941846cb5fc4a8c70b669df32",
+          "0xe28c75ac98e021497cd5e1f37905098352270072bc30656d28d6aa3cf79d3348",
+          "0xe145da688cb4ab556fac000eac4719497e77efc121b6c08c5f6677012e9a7043",
+          "0xc93ae1ac02c2e537ff3deee7b5ea98c8472971e89745e389343a71e74919147a",
+          "0xeb890c382380666f666ba60f7f0b3db22cfffd68081721460ba9e3bb2cae8725"
+        ],
+        "transactionsRoot": "0x0fe804640c0a8ef573425a081eeaf0a3c7ff8c50be5bee375ddfbba122b99027",
+        "uncles": [],
+        "withdrawals": [],
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421"
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0x2874d7c",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 830.5149509978946,
+      "result": {
+        "hash": "0x2fae8b8fdb4c2fbe46143be649af311e6b05c284d7d6a04497fb8e79e6050c65",
+        "parentHash": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "stateRoot": "0xd1313006e6047f0ce9d16a3c03ae2840f4ca1f5790057de9701c9648d572ae28",
+        "transactionsRoot": "0x0fe804640c0a8ef573425a081eeaf0a3c7ff8c50be5bee375ddfbba122b99027",
+        "receiptsRoot": "0x5fc1622d860a35630d9123b02dd219f8083c441a5e34beabed2740b53a3475f7",
+        "logsBloom": "0x81008060040040000200000400000000080002400001104000000000000000800000000000000204000000040000100200408000a000002004000080002200000000040000838004000000080000000007400001010000000000002000010000010020000200400002000000802048000000000010080000000000100000016000c00008000080000000000000010000400000000c0040080400010001000004021004000000040000040000000004000000002000000400000040004200000008000003000000005000000010080000000000000000100000200090000020200010000000000000200000400000020888000040000001000000040000004000",
+        "difficulty": "0x0",
+        "number": "0x2874d7c",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0xeeaf7",
+        "timestamp": "0x6a07c0b7",
+        "extraData": "0x00000004a817c800",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "baseFeePerGas": "0x4a817c800",
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+        "blobGasUsed": "0x0",
+        "excessBlobGas": "0x0",
+        "parentBeaconBlockRoot": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": "0xd30",
+        "uncles": [],
+        "transactions": [
+          "0x97164e70acf0ef6b7f45f6e3a6bf23708d496cdf04d546c599390bd5413d4268",
+          "0xfde60595defb0f73c8a8e2d21e00746d3ffdf2d6a9f79464317add1b132e74fc",
+          "0x833da37591b497613ea73922fa1686d0db0a8324a95977613106b42bf2aa37d6",
+          "0x596abc17cfd13215142340adf9fe9a1143acfe60663d24cd5c5402e7210f3726",
+          "0x9092608e2a1702ecb6b7062c9cb7e63e1630b361494111a8e79cc01232bd6540",
+          "0x71a6f2b74e5797d41f688df4429103a83c2d32271d3a77c36df9f6b7fff6cc2a",
+          "0xd058bc3ea68d8478c8510b28f2b556a0daedc3949b9ee8982472647a08e97d1f",
+          "0xa3e3754fde245cfafbc7b78d2cfdb2d6f23fb0a60cdac71a9bae428a32ed214c",
+          "0xeb7fedce336cfdcf43ffb986d146357b260db52941846cb5fc4a8c70b669df32",
+          "0xe28c75ac98e021497cd5e1f37905098352270072bc30656d28d6aa3cf79d3348",
+          "0xe145da688cb4ab556fac000eac4719497e77efc121b6c08c5f6677012e9a7043",
+          "0xc93ae1ac02c2e537ff3deee7b5ea98c8472971e89745e389343a71e74919147a",
+          "0xeb890c382380666f666ba60f7f0b3db22cfffd68081721460ba9e3bb2cae8725"
+        ],
+        "withdrawals": []
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0x2874d7c",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 612.804716998653,
+      "result": {
+        "baseFeePerGas": "0x4a817c800",
+        "blobGasUsed": "0x0",
+        "difficulty": "0x0",
+        "excessBlobGas": "0x0",
+        "extraData": "0x00000004a817c800",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0xeeaf7",
+        "hash": "0x2fae8b8fdb4c2fbe46143be649af311e6b05c284d7d6a04497fb8e79e6050c65",
+        "logsBloom": "0x81008060040040000200000400000000080002400001104000000000000000800000000000000204000000040000100200408000a000002004000080002200000000040000838004000000080000000007400001010000000000002000010000010020000200400002000000802048000000000010080000000000100000016000c00008000080000000000000010000400000000c0040080400010001000004021004000000040000040000000004000000002000000400000040004200000008000003000000005000000010080000000000000000100000200090000020200010000000000000200000400000020888000040000001000000040000004000",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "number": "0x2874d7c",
+        "parentBeaconBlockRoot": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "parentHash": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "receiptsRoot": "0x5fc1622d860a35630d9123b02dd219f8083c441a5e34beabed2740b53a3475f7",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "size": "0xd30",
+        "stateRoot": "0xd1313006e6047f0ce9d16a3c03ae2840f4ca1f5790057de9701c9648d572ae28",
+        "timestamp": "0x6a07c0b7",
+        "transactions": [
+          "0x97164e70acf0ef6b7f45f6e3a6bf23708d496cdf04d546c599390bd5413d4268",
+          "0xfde60595defb0f73c8a8e2d21e00746d3ffdf2d6a9f79464317add1b132e74fc",
+          "0x833da37591b497613ea73922fa1686d0db0a8324a95977613106b42bf2aa37d6",
+          "0x596abc17cfd13215142340adf9fe9a1143acfe60663d24cd5c5402e7210f3726",
+          "0x9092608e2a1702ecb6b7062c9cb7e63e1630b361494111a8e79cc01232bd6540",
+          "0x71a6f2b74e5797d41f688df4429103a83c2d32271d3a77c36df9f6b7fff6cc2a",
+          "0xd058bc3ea68d8478c8510b28f2b556a0daedc3949b9ee8982472647a08e97d1f",
+          "0xa3e3754fde245cfafbc7b78d2cfdb2d6f23fb0a60cdac71a9bae428a32ed214c",
+          "0xeb7fedce336cfdcf43ffb986d146357b260db52941846cb5fc4a8c70b669df32",
+          "0xe28c75ac98e021497cd5e1f37905098352270072bc30656d28d6aa3cf79d3348",
+          "0xe145da688cb4ab556fac000eac4719497e77efc121b6c08c5f6677012e9a7043",
+          "0xc93ae1ac02c2e537ff3deee7b5ea98c8472971e89745e389343a71e74919147a",
+          "0xeb890c382380666f666ba60f7f0b3db22cfffd68081721460ba9e3bb2cae8725"
+        ],
+        "transactionsRoot": "0x0fe804640c0a8ef573425a081eeaf0a3c7ff8c50be5bee375ddfbba122b99027",
+        "uncles": [],
+        "withdrawals": [],
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421"
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0x2874d7b",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 406.4510780008277,
+      "result": {
+        "hash": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "parentHash": "0xd7149e05601979a1b601e7a8193e991bfedc816ea2dae5ba5b8e1432d6296c88",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "stateRoot": "0x8e5364d415b68a4ae6c165a15a6df626fdde886cf0be902492d3e3cdc07811b7",
+        "transactionsRoot": "0x5b481517b2fabbcff77a5af5d577212c3079484841dc816f2dbe5b02cd8502b9",
+        "receiptsRoot": "0x5c9f025e61fdeacf8c526986436a0c574296b4f8df788a8b59bcd932dc09e47c",
+        "logsBloom": "0x0000004020000008000a0000000080800000086800031400440000030020000000004020000002220000100000000000002000008000200084000000103240200000840000428008000020084000000001200208414000000000000080050400000005000000000824000000810a41000020000010088400100000100208014000c00108000100012000000400000000000000010c4100020000000100000004024000002000000000000000410004000100002a000000020000400042000000000800020108104850001000002000000000000000001000000c0412080000604010080000000400000000600400000088840041020042500000062000000800",
+        "difficulty": "0x0",
+        "number": "0x2874d7b",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0x119efe",
+        "timestamp": "0x6a07c0b6",
+        "extraData": "0x00000004a817c800",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "baseFeePerGas": "0x4a817c800",
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+        "blobGasUsed": "0x0",
+        "excessBlobGas": "0x0",
+        "parentBeaconBlockRoot": "0xd7149e05601979a1b601e7a8193e991bfedc816ea2dae5ba5b8e1432d6296c88",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": "0x180a",
+        "uncles": [],
+        "transactions": [
+          "0x3ab98af84def461f2b83a50264a8c46140cbf1d1a3487cd79427a1eb80aef6ea",
+          "0x41cb9dad102863eece26a694951f41b40882540e1fc768c858202c55c3acfa8a",
+          "0xbc4c3e00ae7deb17cd397fa16937bd78009847de877674740e4cf7f9d51cf163",
+          "0x9671813a40568bf7e63f56b2a4bf4c44f7dccbbab4005ce8b5b1debbce7416e0",
+          "0x60ce3444dc8c298a73442a59c11a9bebb0334eb2b47cf6de84bf08580f20ec78",
+          "0x41cbcbcf45c162838ee02d770b0d4c5a76d5ff1407b12e9b257e2e37ce7a3e00",
+          "0x2fad6ed4c47520ab792e32a08f18e09102f9bef0963f50a49c000802c0a15e0c",
+          "0xbf1485b2bef3940fbfeedddec419f090b015e68a8da011a4fc6cdda131cb2c9e",
+          "0x8818980133652384b3b5eb7bf9a5eddd26bd464d225b096c2fa4da6a224aab54",
+          "0x17d93485ff7d4e9046a24d4cdc1e9011964d9c5873e8a983b8db90a4773264c7",
+          "0xae57f758bacf36f52556a99e41def74b34e49f9e97a081f9ad090526367e8dbd",
+          "0x836e7896d4c0d26a042bb53ebd06c6abb418e503d87a5424b4a2e6fc710d4530",
+          "0xa6362acb2500a9f51a4b8c8978c6be500e8ebfb2b8d32e5d15f72aa6ef96e156",
+          "0x82e8d5adc12d1b3208e1b2d9ac6fd6480a20e25c0679892684167616f0d091d3",
+          "0x74006cd0213ad32eb120cc721f47420d9849d4340de0e1b09e790d329e773920",
+          "0x2ffdf93e92315a54c9ae716297bc158cfd884de6492a86a5098b030438267cf5",
+          "0x2ce62ec8695379c7aa76fa41dbb7c03ab91dc39f0b8f4d2ee407be8c9fbe4964"
+        ],
+        "withdrawals": []
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0x2874d7b",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1160.4140939998615,
+      "result": {
+        "baseFeePerGas": "0x4a817c800",
+        "blobGasUsed": "0x0",
+        "difficulty": "0x0",
+        "excessBlobGas": "0x0",
+        "extraData": "0x00000004a817c800",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0x119efe",
+        "hash": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "logsBloom": "0x0000004020000008000a0000000080800000086800031400440000030020000000004020000002220000100000000000002000008000200084000000103240200000840000428008000020084000000001200208414000000000000080050400000005000000000824000000810a41000020000010088400100000100208014000c00108000100012000000400000000000000010c4100020000000100000004024000002000000000000000410004000100002a000000020000400042000000000800020108104850001000002000000000000000001000000c0412080000604010080000000400000000600400000088840041020042500000062000000800",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "number": "0x2874d7b",
+        "parentBeaconBlockRoot": "0xd7149e05601979a1b601e7a8193e991bfedc816ea2dae5ba5b8e1432d6296c88",
+        "parentHash": "0xd7149e05601979a1b601e7a8193e991bfedc816ea2dae5ba5b8e1432d6296c88",
+        "receiptsRoot": "0x5c9f025e61fdeacf8c526986436a0c574296b4f8df788a8b59bcd932dc09e47c",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "size": "0x180a",
+        "stateRoot": "0x8e5364d415b68a4ae6c165a15a6df626fdde886cf0be902492d3e3cdc07811b7",
+        "timestamp": "0x6a07c0b6",
+        "transactions": [
+          "0x3ab98af84def461f2b83a50264a8c46140cbf1d1a3487cd79427a1eb80aef6ea",
+          "0x41cb9dad102863eece26a694951f41b40882540e1fc768c858202c55c3acfa8a",
+          "0xbc4c3e00ae7deb17cd397fa16937bd78009847de877674740e4cf7f9d51cf163",
+          "0x9671813a40568bf7e63f56b2a4bf4c44f7dccbbab4005ce8b5b1debbce7416e0",
+          "0x60ce3444dc8c298a73442a59c11a9bebb0334eb2b47cf6de84bf08580f20ec78",
+          "0x41cbcbcf45c162838ee02d770b0d4c5a76d5ff1407b12e9b257e2e37ce7a3e00",
+          "0x2fad6ed4c47520ab792e32a08f18e09102f9bef0963f50a49c000802c0a15e0c",
+          "0xbf1485b2bef3940fbfeedddec419f090b015e68a8da011a4fc6cdda131cb2c9e",
+          "0x8818980133652384b3b5eb7bf9a5eddd26bd464d225b096c2fa4da6a224aab54",
+          "0x17d93485ff7d4e9046a24d4cdc1e9011964d9c5873e8a983b8db90a4773264c7",
+          "0xae57f758bacf36f52556a99e41def74b34e49f9e97a081f9ad090526367e8dbd",
+          "0x836e7896d4c0d26a042bb53ebd06c6abb418e503d87a5424b4a2e6fc710d4530",
+          "0xa6362acb2500a9f51a4b8c8978c6be500e8ebfb2b8d32e5d15f72aa6ef96e156",
+          "0x82e8d5adc12d1b3208e1b2d9ac6fd6480a20e25c0679892684167616f0d091d3",
+          "0x74006cd0213ad32eb120cc721f47420d9849d4340de0e1b09e790d329e773920",
+          "0x2ffdf93e92315a54c9ae716297bc158cfd884de6492a86a5098b030438267cf5",
+          "0x2ce62ec8695379c7aa76fa41dbb7c03ab91dc39f0b8f4d2ee407be8c9fbe4964"
+        ],
+        "transactionsRoot": "0x5b481517b2fabbcff77a5af5d577212c3079484841dc816f2dbe5b02cd8502b9",
+        "uncles": [],
+        "withdrawals": [],
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421"
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0x2874d7b",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1116.2902940013737,
+      "result": {
+        "hash": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "parentHash": "0xd7149e05601979a1b601e7a8193e991bfedc816ea2dae5ba5b8e1432d6296c88",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "stateRoot": "0x8e5364d415b68a4ae6c165a15a6df626fdde886cf0be902492d3e3cdc07811b7",
+        "transactionsRoot": "0x5b481517b2fabbcff77a5af5d577212c3079484841dc816f2dbe5b02cd8502b9",
+        "receiptsRoot": "0x5c9f025e61fdeacf8c526986436a0c574296b4f8df788a8b59bcd932dc09e47c",
+        "logsBloom": "0x0000004020000008000a0000000080800000086800031400440000030020000000004020000002220000100000000000002000008000200084000000103240200000840000428008000020084000000001200208414000000000000080050400000005000000000824000000810a41000020000010088400100000100208014000c00108000100012000000400000000000000010c4100020000000100000004024000002000000000000000410004000100002a000000020000400042000000000800020108104850001000002000000000000000001000000c0412080000604010080000000400000000600400000088840041020042500000062000000800",
+        "difficulty": "0x0",
+        "number": "0x2874d7b",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0x119efe",
+        "timestamp": "0x6a07c0b6",
+        "extraData": "0x00000004a817c800",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "baseFeePerGas": "0x4a817c800",
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+        "blobGasUsed": "0x0",
+        "excessBlobGas": "0x0",
+        "parentBeaconBlockRoot": "0xd7149e05601979a1b601e7a8193e991bfedc816ea2dae5ba5b8e1432d6296c88",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": "0x180a",
+        "uncles": [],
+        "transactions": [
+          "0x3ab98af84def461f2b83a50264a8c46140cbf1d1a3487cd79427a1eb80aef6ea",
+          "0x41cb9dad102863eece26a694951f41b40882540e1fc768c858202c55c3acfa8a",
+          "0xbc4c3e00ae7deb17cd397fa16937bd78009847de877674740e4cf7f9d51cf163",
+          "0x9671813a40568bf7e63f56b2a4bf4c44f7dccbbab4005ce8b5b1debbce7416e0",
+          "0x60ce3444dc8c298a73442a59c11a9bebb0334eb2b47cf6de84bf08580f20ec78",
+          "0x41cbcbcf45c162838ee02d770b0d4c5a76d5ff1407b12e9b257e2e37ce7a3e00",
+          "0x2fad6ed4c47520ab792e32a08f18e09102f9bef0963f50a49c000802c0a15e0c",
+          "0xbf1485b2bef3940fbfeedddec419f090b015e68a8da011a4fc6cdda131cb2c9e",
+          "0x8818980133652384b3b5eb7bf9a5eddd26bd464d225b096c2fa4da6a224aab54",
+          "0x17d93485ff7d4e9046a24d4cdc1e9011964d9c5873e8a983b8db90a4773264c7",
+          "0xae57f758bacf36f52556a99e41def74b34e49f9e97a081f9ad090526367e8dbd",
+          "0x836e7896d4c0d26a042bb53ebd06c6abb418e503d87a5424b4a2e6fc710d4530",
+          "0xa6362acb2500a9f51a4b8c8978c6be500e8ebfb2b8d32e5d15f72aa6ef96e156",
+          "0x82e8d5adc12d1b3208e1b2d9ac6fd6480a20e25c0679892684167616f0d091d3",
+          "0x74006cd0213ad32eb120cc721f47420d9849d4340de0e1b09e790d329e773920",
+          "0x2ffdf93e92315a54c9ae716297bc158cfd884de6492a86a5098b030438267cf5",
+          "0x2ce62ec8695379c7aa76fa41dbb7c03ab91dc39f0b8f4d2ee407be8c9fbe4964"
+        ],
+        "withdrawals": []
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0x2874d7b",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1337.4518919990805,
+      "result": {
+        "baseFeePerGas": "0x4a817c800",
+        "blobGasUsed": "0x0",
+        "difficulty": "0x0",
+        "excessBlobGas": "0x0",
+        "extraData": "0x00000004a817c800",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0x119efe",
+        "hash": "0x4bcf2a125259cd589972e014c98c1c085f09c52cfbcbd3512e824218133c2c9f",
+        "logsBloom": "0x0000004020000008000a0000000080800000086800031400440000030020000000004020000002220000100000000000002000008000200084000000103240200000840000428008000020084000000001200208414000000000000080050400000005000000000824000000810a41000020000010088400100000100208014000c00108000100012000000400000000000000010c4100020000000100000004024000002000000000000000410004000100002a000000020000400042000000000800020108104850001000002000000000000000001000000c0412080000604010080000000400000000600400000088840041020042500000062000000800",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "number": "0x2874d7b",
+        "parentBeaconBlockRoot": "0xd7149e05601979a1b601e7a8193e991bfedc816ea2dae5ba5b8e1432d6296c88",
+        "parentHash": "0xd7149e05601979a1b601e7a8193e991bfedc816ea2dae5ba5b8e1432d6296c88",
+        "receiptsRoot": "0x5c9f025e61fdeacf8c526986436a0c574296b4f8df788a8b59bcd932dc09e47c",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "size": "0x180a",
+        "stateRoot": "0x8e5364d415b68a4ae6c165a15a6df626fdde886cf0be902492d3e3cdc07811b7",
+        "timestamp": "0x6a07c0b6",
+        "transactions": [
+          "0x3ab98af84def461f2b83a50264a8c46140cbf1d1a3487cd79427a1eb80aef6ea",
+          "0x41cb9dad102863eece26a694951f41b40882540e1fc768c858202c55c3acfa8a",
+          "0xbc4c3e00ae7deb17cd397fa16937bd78009847de877674740e4cf7f9d51cf163",
+          "0x9671813a40568bf7e63f56b2a4bf4c44f7dccbbab4005ce8b5b1debbce7416e0",
+          "0x60ce3444dc8c298a73442a59c11a9bebb0334eb2b47cf6de84bf08580f20ec78",
+          "0x41cbcbcf45c162838ee02d770b0d4c5a76d5ff1407b12e9b257e2e37ce7a3e00",
+          "0x2fad6ed4c47520ab792e32a08f18e09102f9bef0963f50a49c000802c0a15e0c",
+          "0xbf1485b2bef3940fbfeedddec419f090b015e68a8da011a4fc6cdda131cb2c9e",
+          "0x8818980133652384b3b5eb7bf9a5eddd26bd464d225b096c2fa4da6a224aab54",
+          "0x17d93485ff7d4e9046a24d4cdc1e9011964d9c5873e8a983b8db90a4773264c7",
+          "0xae57f758bacf36f52556a99e41def74b34e49f9e97a081f9ad090526367e8dbd",
+          "0x836e7896d4c0d26a042bb53ebd06c6abb418e503d87a5424b4a2e6fc710d4530",
+          "0xa6362acb2500a9f51a4b8c8978c6be500e8ebfb2b8d32e5d15f72aa6ef96e156",
+          "0x82e8d5adc12d1b3208e1b2d9ac6fd6480a20e25c0679892684167616f0d091d3",
+          "0x74006cd0213ad32eb120cc721f47420d9849d4340de0e1b09e790d329e773920",
+          "0x2ffdf93e92315a54c9ae716297bc158cfd884de6492a86a5098b030438267cf5",
+          "0x2ce62ec8695379c7aa76fa41dbb7c03ab91dc39f0b8f4d2ee407be8c9fbe4964"
+        ],
+        "transactionsRoot": "0x5b481517b2fabbcff77a5af5d577212c3079484841dc816f2dbe5b02cd8502b9",
+        "uncles": [],
+        "withdrawals": [],
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421"
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0x2874d74",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 622.1186959992338,
+      "result": {
+        "hash": "0x8e6fd98d7f97e98c2647cf82f0e837cfd98150be40b1270f7678badcbefb72fa",
+        "parentHash": "0xe92c233063f17710364bdb10ddb3363b019487e357d21c61a5a41650717072eb",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "stateRoot": "0x479e3f311e3727b6b52d694dd1fcac68ebf39e5f44a4e4f89cb92d42c886a29d",
+        "transactionsRoot": "0x496f8e06b63a3f7381100e45fd07103dd634173f2e7744385882aa9df83ce9ae",
+        "receiptsRoot": "0x8dc2a34f84aaf272e163477e249d89860a4810db5f0203a1f49d80c0a15528ee",
+        "logsBloom": "0x012000600008400000241004800000810830024000035800008104100100100100004004020402080000a26c000010210100a0998a1080080400480810320010012004002002b000001002081000006005802000610000400020000880c1000001200010420000000000000080004890000100003018000000642410004401610ac00028100820001200004002000000400111010c0040280000004000010505021000100000040c1000008800000404000000202040000000014000422010004050018b00000000d0020000008104000800000000001418100000100000243400100000400000400000204122004000000020c04400004003a0040010144800",
+        "difficulty": "0x0",
+        "number": "0x2874d74",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0x2d47f1",
+        "timestamp": "0x6a07c0b3",
+        "extraData": "0x00000004a817c800",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "baseFeePerGas": "0x4a817c800",
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+        "blobGasUsed": "0x0",
+        "excessBlobGas": "0x0",
+        "parentBeaconBlockRoot": "0xe92c233063f17710364bdb10ddb3363b019487e357d21c61a5a41650717072eb",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": "0x1f77",
+        "uncles": [],
+        "transactions": [
+          "0xcd468f0c78cbb284460030f0cd2ed62b47bcd3f9c1d564902af220eb519abb14",
+          "0x195368900008dec975e5a57dba90c226f2d1af53915825b68a043d66972f0878",
+          "0xf9f6daa87ddf9aad1afc24ea454b746c733586cc40243b94a509d912401c35d3",
+          "0xcdd2ae2dbe2e52338e7f29bbe412b58fc2232bc9e1288d79f825dadaf3319630",
+          "0x89d21b8ebec51a6e50babc60dbe027561a4f4db9549feea4f8a6a5e8b3292e2b",
+          "0x028164cfb2e1dd96b0d03bd669a27cde294626ce720ac4a4566973b2caf23c8c",
+          "0x928b0c3ffddc465bcab9d2b8b0883f870eb98284fb3923e278ac4fb6940e42b3",
+          "0x50bf1fdeab4eadf0d2a8605863162921605fe00eae15f041dac2239296f18903",
+          "0xbbc021b0dd202705f3b0205a4f581394545340c6a1326c47eedadb378ff58b4d",
+          "0xe374968d0cbce8b30aeaecdd88f174f176e7e8d156601661ccb66f2091f241d9",
+          "0xcaad02b8c5c531365049b6a6445eed6dc14a345458cdb269304d60e19640b6ca",
+          "0x44e913d6f8408739fd44ff40a4912ce70b7f97d55255bc6c31e1973fa2efcae2",
+          "0xf2341a1e3addf8b65e43741644053b8b9d1a1d44f356454990d29d0e098c7122",
+          "0xf1c84926090594a2578516d1fd342486344889394bce367d4251153c66f96ef5",
+          "0x9f8650065f71319866d71183008a92d1a8e020b55dad574c672749048fabfc19",
+          "0xc70b3f6f429fce58ec8f53fe70d23c3434208bc211a91249a6a00cb121f55d7e",
+          "0x4d192511cd885f8278847fd2574a8c0bac0dea4b13c112f33a3024246df120c8",
+          "0x9868d0b6fe9f607404fd83f4a7d3017fc7aa6d79975408f83fc831699ad8bcb4",
+          "0xa9571512ae8456aa6bbd28bc40587cc7161a4a3a1274f0281eb55968f3291bfa",
+          "0xfaa4d4a70c7f845fc8cbb0dd88964bdf84e7cb904f736ed69ddc25676df5ba17",
+          "0xd9e277d13c11cd816ac96478fc640e0b46e27f23045b38fc37b4664d3ffe0edd",
+          "0xdbc4f7abbea3179343ce2970368a62ecef32c34b391fc16975b2803a75e95462",
+          "0x759c4ac7790cd19d15aec3acab1fd7d14ba2c0507804876351565138345ffcdd",
+          "0xa1fffebe28676c111697c377895e25cffb42ee129582810b6186dd8b738ea2fe",
+          "0x95de381c040c9035c91a2cd0683522829569cb131f67b6d1d4e3eee78ffe6ab3",
+          "0xa30e3924b77adef9c8c67f146fb01ab8b2b4dd5bc5f0f19c3b9033dcad02d84d",
+          "0xcaad0e7c2e236df90ddf6c9fa24aebf71225cc1de67d33c8e46b4689cd8242ad",
+          "0xbedbd27fcd56e4c70201a9c6b1ea492f82acdf82111cd2743bfab0a4ce4ffbc0",
+          "0x93b4fb19ba535f8692762ff57e294fb6d9bf3cb88fc175eb060e2e309c30700e",
+          "0xb81678abd0c85f029616b422994ea73ff3df38cf0bf9ac7daa96d30c90419f07",
+          "0x5508a8dc1a03bdcb464de6210b799e4f5c675447e2c6ea44cb085b47b36f947f",
+          "0x023e73667d77e384f02dded1bf7a12ca4c53dbd3772287abb83562052505a27e",
+          "0x730f19f7910d06e1ec34a6aabeaaa1e9d3082b56ecb5e276961d3df624ef7963",
+          "0x109cf492c4752806dbe92bfd328d3087b8c6e83f40808fe40c5b519c1f2ccef7"
+        ],
+        "withdrawals": []
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0x2874d74",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 2389.8676870012423,
+      "result": {
+        "baseFeePerGas": "0x4a817c800",
+        "blobGasUsed": "0x0",
+        "difficulty": "0x0",
+        "excessBlobGas": "0x0",
+        "extraData": "0x00000004a817c800",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0x2d47f1",
+        "hash": "0x8e6fd98d7f97e98c2647cf82f0e837cfd98150be40b1270f7678badcbefb72fa",
+        "logsBloom": "0x012000600008400000241004800000810830024000035800008104100100100100004004020402080000a26c000010210100a0998a1080080400480810320010012004002002b000001002081000006005802000610000400020000880c1000001200010420000000000000080004890000100003018000000642410004401610ac00028100820001200004002000000400111010c0040280000004000010505021000100000040c1000008800000404000000202040000000014000422010004050018b00000000d0020000008104000800000000001418100000100000243400100000400000400000204122004000000020c04400004003a0040010144800",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "number": "0x2874d74",
+        "parentBeaconBlockRoot": "0xe92c233063f17710364bdb10ddb3363b019487e357d21c61a5a41650717072eb",
+        "parentHash": "0xe92c233063f17710364bdb10ddb3363b019487e357d21c61a5a41650717072eb",
+        "receiptsRoot": "0x8dc2a34f84aaf272e163477e249d89860a4810db5f0203a1f49d80c0a15528ee",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "size": "0x1f77",
+        "stateRoot": "0x479e3f311e3727b6b52d694dd1fcac68ebf39e5f44a4e4f89cb92d42c886a29d",
+        "timestamp": "0x6a07c0b3",
+        "transactions": [
+          "0xcd468f0c78cbb284460030f0cd2ed62b47bcd3f9c1d564902af220eb519abb14",
+          "0x195368900008dec975e5a57dba90c226f2d1af53915825b68a043d66972f0878",
+          "0xf9f6daa87ddf9aad1afc24ea454b746c733586cc40243b94a509d912401c35d3",
+          "0xcdd2ae2dbe2e52338e7f29bbe412b58fc2232bc9e1288d79f825dadaf3319630",
+          "0x89d21b8ebec51a6e50babc60dbe027561a4f4db9549feea4f8a6a5e8b3292e2b",
+          "0x028164cfb2e1dd96b0d03bd669a27cde294626ce720ac4a4566973b2caf23c8c",
+          "0x928b0c3ffddc465bcab9d2b8b0883f870eb98284fb3923e278ac4fb6940e42b3",
+          "0x50bf1fdeab4eadf0d2a8605863162921605fe00eae15f041dac2239296f18903",
+          "0xbbc021b0dd202705f3b0205a4f581394545340c6a1326c47eedadb378ff58b4d",
+          "0xe374968d0cbce8b30aeaecdd88f174f176e7e8d156601661ccb66f2091f241d9",
+          "0xcaad02b8c5c531365049b6a6445eed6dc14a345458cdb269304d60e19640b6ca",
+          "0x44e913d6f8408739fd44ff40a4912ce70b7f97d55255bc6c31e1973fa2efcae2",
+          "0xf2341a1e3addf8b65e43741644053b8b9d1a1d44f356454990d29d0e098c7122",
+          "0xf1c84926090594a2578516d1fd342486344889394bce367d4251153c66f96ef5",
+          "0x9f8650065f71319866d71183008a92d1a8e020b55dad574c672749048fabfc19",
+          "0xc70b3f6f429fce58ec8f53fe70d23c3434208bc211a91249a6a00cb121f55d7e",
+          "0x4d192511cd885f8278847fd2574a8c0bac0dea4b13c112f33a3024246df120c8",
+          "0x9868d0b6fe9f607404fd83f4a7d3017fc7aa6d79975408f83fc831699ad8bcb4",
+          "0xa9571512ae8456aa6bbd28bc40587cc7161a4a3a1274f0281eb55968f3291bfa",
+          "0xfaa4d4a70c7f845fc8cbb0dd88964bdf84e7cb904f736ed69ddc25676df5ba17",
+          "0xd9e277d13c11cd816ac96478fc640e0b46e27f23045b38fc37b4664d3ffe0edd",
+          "0xdbc4f7abbea3179343ce2970368a62ecef32c34b391fc16975b2803a75e95462",
+          "0x759c4ac7790cd19d15aec3acab1fd7d14ba2c0507804876351565138345ffcdd",
+          "0xa1fffebe28676c111697c377895e25cffb42ee129582810b6186dd8b738ea2fe",
+          "0x95de381c040c9035c91a2cd0683522829569cb131f67b6d1d4e3eee78ffe6ab3",
+          "0xa30e3924b77adef9c8c67f146fb01ab8b2b4dd5bc5f0f19c3b9033dcad02d84d",
+          "0xcaad0e7c2e236df90ddf6c9fa24aebf71225cc1de67d33c8e46b4689cd8242ad",
+          "0xbedbd27fcd56e4c70201a9c6b1ea492f82acdf82111cd2743bfab0a4ce4ffbc0",
+          "0x93b4fb19ba535f8692762ff57e294fb6d9bf3cb88fc175eb060e2e309c30700e",
+          "0xb81678abd0c85f029616b422994ea73ff3df38cf0bf9ac7daa96d30c90419f07",
+          "0x5508a8dc1a03bdcb464de6210b799e4f5c675447e2c6ea44cb085b47b36f947f",
+          "0x023e73667d77e384f02dded1bf7a12ca4c53dbd3772287abb83562052505a27e",
+          "0x730f19f7910d06e1ec34a6aabeaaa1e9d3082b56ecb5e276961d3df624ef7963",
+          "0x109cf492c4752806dbe92bfd328d3087b8c6e83f40808fe40c5b519c1f2ccef7"
+        ],
+        "transactionsRoot": "0x496f8e06b63a3f7381100e45fd07103dd634173f2e7744385882aa9df83ce9ae",
+        "uncles": [],
+        "withdrawals": [],
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421"
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0x2874d74",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1061.8324930001108,
+      "result": {
+        "hash": "0x8e6fd98d7f97e98c2647cf82f0e837cfd98150be40b1270f7678badcbefb72fa",
+        "parentHash": "0xe92c233063f17710364bdb10ddb3363b019487e357d21c61a5a41650717072eb",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "stateRoot": "0x479e3f311e3727b6b52d694dd1fcac68ebf39e5f44a4e4f89cb92d42c886a29d",
+        "transactionsRoot": "0x496f8e06b63a3f7381100e45fd07103dd634173f2e7744385882aa9df83ce9ae",
+        "receiptsRoot": "0x8dc2a34f84aaf272e163477e249d89860a4810db5f0203a1f49d80c0a15528ee",
+        "logsBloom": "0x012000600008400000241004800000810830024000035800008104100100100100004004020402080000a26c000010210100a0998a1080080400480810320010012004002002b000001002081000006005802000610000400020000880c1000001200010420000000000000080004890000100003018000000642410004401610ac00028100820001200004002000000400111010c0040280000004000010505021000100000040c1000008800000404000000202040000000014000422010004050018b00000000d0020000008104000800000000001418100000100000243400100000400000400000204122004000000020c04400004003a0040010144800",
+        "difficulty": "0x0",
+        "number": "0x2874d74",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0x2d47f1",
+        "timestamp": "0x6a07c0b3",
+        "extraData": "0x00000004a817c800",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "baseFeePerGas": "0x4a817c800",
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+        "blobGasUsed": "0x0",
+        "excessBlobGas": "0x0",
+        "parentBeaconBlockRoot": "0xe92c233063f17710364bdb10ddb3363b019487e357d21c61a5a41650717072eb",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": "0x1f77",
+        "uncles": [],
+        "transactions": [
+          "0xcd468f0c78cbb284460030f0cd2ed62b47bcd3f9c1d564902af220eb519abb14",
+          "0x195368900008dec975e5a57dba90c226f2d1af53915825b68a043d66972f0878",
+          "0xf9f6daa87ddf9aad1afc24ea454b746c733586cc40243b94a509d912401c35d3",
+          "0xcdd2ae2dbe2e52338e7f29bbe412b58fc2232bc9e1288d79f825dadaf3319630",
+          "0x89d21b8ebec51a6e50babc60dbe027561a4f4db9549feea4f8a6a5e8b3292e2b",
+          "0x028164cfb2e1dd96b0d03bd669a27cde294626ce720ac4a4566973b2caf23c8c",
+          "0x928b0c3ffddc465bcab9d2b8b0883f870eb98284fb3923e278ac4fb6940e42b3",
+          "0x50bf1fdeab4eadf0d2a8605863162921605fe00eae15f041dac2239296f18903",
+          "0xbbc021b0dd202705f3b0205a4f581394545340c6a1326c47eedadb378ff58b4d",
+          "0xe374968d0cbce8b30aeaecdd88f174f176e7e8d156601661ccb66f2091f241d9",
+          "0xcaad02b8c5c531365049b6a6445eed6dc14a345458cdb269304d60e19640b6ca",
+          "0x44e913d6f8408739fd44ff40a4912ce70b7f97d55255bc6c31e1973fa2efcae2",
+          "0xf2341a1e3addf8b65e43741644053b8b9d1a1d44f356454990d29d0e098c7122",
+          "0xf1c84926090594a2578516d1fd342486344889394bce367d4251153c66f96ef5",
+          "0x9f8650065f71319866d71183008a92d1a8e020b55dad574c672749048fabfc19",
+          "0xc70b3f6f429fce58ec8f53fe70d23c3434208bc211a91249a6a00cb121f55d7e",
+          "0x4d192511cd885f8278847fd2574a8c0bac0dea4b13c112f33a3024246df120c8",
+          "0x9868d0b6fe9f607404fd83f4a7d3017fc7aa6d79975408f83fc831699ad8bcb4",
+          "0xa9571512ae8456aa6bbd28bc40587cc7161a4a3a1274f0281eb55968f3291bfa",
+          "0xfaa4d4a70c7f845fc8cbb0dd88964bdf84e7cb904f736ed69ddc25676df5ba17",
+          "0xd9e277d13c11cd816ac96478fc640e0b46e27f23045b38fc37b4664d3ffe0edd",
+          "0xdbc4f7abbea3179343ce2970368a62ecef32c34b391fc16975b2803a75e95462",
+          "0x759c4ac7790cd19d15aec3acab1fd7d14ba2c0507804876351565138345ffcdd",
+          "0xa1fffebe28676c111697c377895e25cffb42ee129582810b6186dd8b738ea2fe",
+          "0x95de381c040c9035c91a2cd0683522829569cb131f67b6d1d4e3eee78ffe6ab3",
+          "0xa30e3924b77adef9c8c67f146fb01ab8b2b4dd5bc5f0f19c3b9033dcad02d84d",
+          "0xcaad0e7c2e236df90ddf6c9fa24aebf71225cc1de67d33c8e46b4689cd8242ad",
+          "0xbedbd27fcd56e4c70201a9c6b1ea492f82acdf82111cd2743bfab0a4ce4ffbc0",
+          "0x93b4fb19ba535f8692762ff57e294fb6d9bf3cb88fc175eb060e2e309c30700e",
+          "0xb81678abd0c85f029616b422994ea73ff3df38cf0bf9ac7daa96d30c90419f07",
+          "0x5508a8dc1a03bdcb464de6210b799e4f5c675447e2c6ea44cb085b47b36f947f",
+          "0x023e73667d77e384f02dded1bf7a12ca4c53dbd3772287abb83562052505a27e",
+          "0x730f19f7910d06e1ec34a6aabeaaa1e9d3082b56ecb5e276961d3df624ef7963",
+          "0x109cf492c4752806dbe92bfd328d3087b8c6e83f40808fe40c5b519c1f2ccef7"
+        ],
+        "withdrawals": []
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0x2874d74",
+        false
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1010.0889839995943,
+      "result": {
+        "baseFeePerGas": "0x4a817c800",
+        "blobGasUsed": "0x0",
+        "difficulty": "0x0",
+        "excessBlobGas": "0x0",
+        "extraData": "0x00000004a817c800",
+        "gasLimit": "0x1c9c380",
+        "gasUsed": "0x2d47f1",
+        "hash": "0x8e6fd98d7f97e98c2647cf82f0e837cfd98150be40b1270f7678badcbefb72fa",
+        "logsBloom": "0x012000600008400000241004800000810830024000035800008104100100100100004004020402080000a26c000010210100a0998a1080080400480810320010012004002002b000001002081000006005802000610000400020000880c1000001200010420000000000000080004890000100003018000000642410004401610ac00028100820001200004002000000400111010c0040280000004000010505021000100000040c1000008800000404000000202040000000014000422010004050018b00000000d0020000008104000800000000001418100000100000243400100000400000400000204122004000000020c04400004003a0040010144800",
+        "miner": "0xa693cc18aa09d33dd388013b7a02e5ff863b8760",
+        "mixHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x0000000000000000",
+        "number": "0x2874d74",
+        "parentBeaconBlockRoot": "0xe92c233063f17710364bdb10ddb3363b019487e357d21c61a5a41650717072eb",
+        "parentHash": "0xe92c233063f17710364bdb10ddb3363b019487e357d21c61a5a41650717072eb",
+        "receiptsRoot": "0x8dc2a34f84aaf272e163477e249d89860a4810db5f0203a1f49d80c0a15528ee",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "size": "0x1f77",
+        "stateRoot": "0x479e3f311e3727b6b52d694dd1fcac68ebf39e5f44a4e4f89cb92d42c886a29d",
+        "timestamp": "0x6a07c0b3",
+        "transactions": [
+          "0xcd468f0c78cbb284460030f0cd2ed62b47bcd3f9c1d564902af220eb519abb14",
+          "0x195368900008dec975e5a57dba90c226f2d1af53915825b68a043d66972f0878",
+          "0xf9f6daa87ddf9aad1afc24ea454b746c733586cc40243b94a509d912401c35d3",
+          "0xcdd2ae2dbe2e52338e7f29bbe412b58fc2232bc9e1288d79f825dadaf3319630",
+          "0x89d21b8ebec51a6e50babc60dbe027561a4f4db9549feea4f8a6a5e8b3292e2b",
+          "0x028164cfb2e1dd96b0d03bd669a27cde294626ce720ac4a4566973b2caf23c8c",
+          "0x928b0c3ffddc465bcab9d2b8b0883f870eb98284fb3923e278ac4fb6940e42b3",
+          "0x50bf1fdeab4eadf0d2a8605863162921605fe00eae15f041dac2239296f18903",
+          "0xbbc021b0dd202705f3b0205a4f581394545340c6a1326c47eedadb378ff58b4d",
+          "0xe374968d0cbce8b30aeaecdd88f174f176e7e8d156601661ccb66f2091f241d9",
+          "0xcaad02b8c5c531365049b6a6445eed6dc14a345458cdb269304d60e19640b6ca",
+          "0x44e913d6f8408739fd44ff40a4912ce70b7f97d55255bc6c31e1973fa2efcae2",
+          "0xf2341a1e3addf8b65e43741644053b8b9d1a1d44f356454990d29d0e098c7122",
+          "0xf1c84926090594a2578516d1fd342486344889394bce367d4251153c66f96ef5",
+          "0x9f8650065f71319866d71183008a92d1a8e020b55dad574c672749048fabfc19",
+          "0xc70b3f6f429fce58ec8f53fe70d23c3434208bc211a91249a6a00cb121f55d7e",
+          "0x4d192511cd885f8278847fd2574a8c0bac0dea4b13c112f33a3024246df120c8",
+          "0x9868d0b6fe9f607404fd83f4a7d3017fc7aa6d79975408f83fc831699ad8bcb4",
+          "0xa9571512ae8456aa6bbd28bc40587cc7161a4a3a1274f0281eb55968f3291bfa",
+          "0xfaa4d4a70c7f845fc8cbb0dd88964bdf84e7cb904f736ed69ddc25676df5ba17",
+          "0xd9e277d13c11cd816ac96478fc640e0b46e27f23045b38fc37b4664d3ffe0edd",
+          "0xdbc4f7abbea3179343ce2970368a62ecef32c34b391fc16975b2803a75e95462",
+          "0x759c4ac7790cd19d15aec3acab1fd7d14ba2c0507804876351565138345ffcdd",
+          "0xa1fffebe28676c111697c377895e25cffb42ee129582810b6186dd8b738ea2fe",
+          "0x95de381c040c9035c91a2cd0683522829569cb131f67b6d1d4e3eee78ffe6ab3",
+          "0xa30e3924b77adef9c8c67f146fb01ab8b2b4dd5bc5f0f19c3b9033dcad02d84d",
+          "0xcaad0e7c2e236df90ddf6c9fa24aebf71225cc1de67d33c8e46b4689cd8242ad",
+          "0xbedbd27fcd56e4c70201a9c6b1ea492f82acdf82111cd2743bfab0a4ce4ffbc0",
+          "0x93b4fb19ba535f8692762ff57e294fb6d9bf3cb88fc175eb060e2e309c30700e",
+          "0xb81678abd0c85f029616b422994ea73ff3df38cf0bf9ac7daa96d30c90419f07",
+          "0x5508a8dc1a03bdcb464de6210b799e4f5c675447e2c6ea44cb085b47b36f947f",
+          "0x023e73667d77e384f02dded1bf7a12ca4c53dbd3772287abb83562052505a27e",
+          "0x730f19f7910d06e1ec34a6aabeaaa1e9d3082b56ecb5e276961d3df624ef7963",
+          "0x109cf492c4752806dbe92bfd328d3087b8c6e83f40808fe40c5b519c1f2ccef7"
+        ],
+        "transactionsRoot": "0x496f8e06b63a3f7381100e45fd07103dd634173f2e7744385882aa9df83ce9ae",
+        "uncles": [],
+        "withdrawals": [],
+        "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421"
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_getBalance",
+      "params": [
+        "0x0000000000000000000000000000000000000000",
+        "0x2874d7c"
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 384.2669939986081,
+      "result": "0x2cb8a229c1b81f12ea0c862",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_getCode",
+      "params": [
+        "0x0000000000000000000000000000000000000000",
+        "0x2874d7c"
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1689.4190720013285,
+      "result": "0x",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_getTransactionCount",
+      "params": [
+        "0x0000000000000000000000000000000000000000",
+        "0x2874d7c"
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1381.7701779989875,
+      "result": "0x0",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_feeHistory",
+      "params": [
+        1,
+        "0x2874d7c",
+        [
+          50
+        ]
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 973.7848840013612,
+      "result": {
+        "baseFeePerGas": [
+          "0x4a817c800",
+          "0x4a817c800"
+        ],
+        "gasUsedRatio": [
+          0.0325885
+        ],
+        "baseFeePerBlobGas": [
+          "0x1",
+          "0x1"
+        ],
+        "blobGasUsedRatio": [
+          0.0
+        ],
+        "oldestBlock": "0x2874d7c",
+        "reward": [
+          [
+            "0x77465ce0"
+          ]
+        ]
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_getLogs",
+      "params": [
+        {
+          "fromBlock": "0x2874d7c",
+          "toBlock": "0x2874d7c",
+          "address": "0x0000000000000000000000000000000000000000"
+        }
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 902.5341859996843,
+      "result": [],
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.drpc.testnet.arc.network",
+      "method": "eth_getBalance",
+      "params": [
+        "0x1",
+        "0x2874d7c"
+      ],
+      "ok": false,
+      "http_status": 400,
+      "latency_ms": 847.9948849999346,
+      "result": null,
+      "error": {
+        "message": "json: cannot unmarshal hex string of odd length into Go value of type common.Address",
+        "code": -32601
+      },
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_getBalance",
+      "params": [
+        "0x0000000000000000000000000000000000000000",
+        "0x2874d7c"
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 645.7591859980312,
+      "result": "0x2cb8a229c1b81f12ea0c862",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_getCode",
+      "params": [
+        "0x0000000000000000000000000000000000000000",
+        "0x2874d7c"
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 683.0074850004166,
+      "result": "0x",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_getTransactionCount",
+      "params": [
+        "0x0000000000000000000000000000000000000000",
+        "0x2874d7c"
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 767.4004829968908,
+      "result": "0x0",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_feeHistory",
+      "params": [
+        1,
+        "0x2874d7c",
+        [
+          50
+        ]
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1256.976972999837,
+      "result": {
+        "baseFeePerGas": [
+          "0x4a817c800",
+          "0x4a817c800"
+        ],
+        "gasUsedRatio": [
+          0.0325885
+        ],
+        "baseFeePerBlobGas": [
+          "0x1",
+          "0x1"
+        ],
+        "blobGasUsedRatio": [
+          0.0
+        ],
+        "oldestBlock": "0x2874d7c",
+        "reward": [
+          [
+            "0x77465ce0"
+          ]
+        ]
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_getLogs",
+      "params": [
+        {
+          "fromBlock": "0x2874d7c",
+          "toBlock": "0x2874d7c",
+          "address": "0x0000000000000000000000000000000000000000"
+        }
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1853.761960999691,
+      "result": [],
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "eth_getBalance",
+      "params": [
+        "0x1",
+        "0x2874d7c"
+      ],
+      "ok": false,
+      "http_status": 200,
+      "latency_ms": 1748.4134630030894,
+      "result": null,
+      "error": {
+        "code": -32602,
+        "message": "Invalid params",
+        "data": "odd number of digits at line 1 column 5"
+      },
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_getBalance",
+      "params": [
+        "0x0000000000000000000000000000000000000000",
+        "0x2874d7c"
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1492.6840820007783,
+      "result": "0x2cb8a229c1b81f12ea0c862",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_getCode",
+      "params": [
+        "0x0000000000000000000000000000000000000000",
+        "0x2874d7c"
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1798.349878998124,
+      "result": "0x",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_getTransactionCount",
+      "params": [
+        "0x0000000000000000000000000000000000000000",
+        "0x2874d7c"
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1386.8173840019153,
+      "result": "0x0",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_feeHistory",
+      "params": [
+        1,
+        "0x2874d7c",
+        [
+          50
+        ]
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1474.2478820007818,
+      "result": {
+        "baseFeePerGas": [
+          "0x4a817c800",
+          "0x4a817c800"
+        ],
+        "gasUsedRatio": [
+          0.0325885
+        ],
+        "baseFeePerBlobGas": [
+          "0x1",
+          "0x1"
+        ],
+        "blobGasUsedRatio": [
+          0.0
+        ],
+        "oldestBlock": "0x2874d7c",
+        "reward": [
+          [
+            "0x77465ce0"
+          ]
+        ]
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_getLogs",
+      "params": [
+        {
+          "fromBlock": "0x2874d7c",
+          "toBlock": "0x2874d7c",
+          "address": "0x0000000000000000000000000000000000000000"
+        }
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1081.441687001643,
+      "result": [],
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.blockdaemon.testnet.arc.network",
+      "method": "eth_getBalance",
+      "params": [
+        "0x1",
+        "0x2874d7c"
+      ],
+      "ok": false,
+      "http_status": 200,
+      "latency_ms": 1031.7444920001435,
+      "result": null,
+      "error": {
+        "code": -32602,
+        "message": "Invalid params",
+        "data": "odd number of digits at line 1 column 5"
+      },
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_getBalance",
+      "params": [
+        "0x0000000000000000000000000000000000000000",
+        "0x2874d7c"
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1387.843188997067,
+      "result": "0x2cb8a229c1b81f12ea0c862",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_getCode",
+      "params": [
+        "0x0000000000000000000000000000000000000000",
+        "0x2874d7c"
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1836.7610860004788,
+      "result": "0x",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_getTransactionCount",
+      "params": [
+        "0x0000000000000000000000000000000000000000",
+        "0x2874d7c"
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 2617.098580001766,
+      "result": "0x0",
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_feeHistory",
+      "params": [
+        1,
+        "0x2874d7c",
+        [
+          50
+        ]
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 2379.053483997268,
+      "result": {
+        "baseFeePerGas": [
+          "0x4a817c800",
+          "0x4a817c800"
+        ],
+        "gasUsedRatio": [
+          0.0325885
+        ],
+        "baseFeePerBlobGas": [
+          "0x1",
+          "0x1"
+        ],
+        "blobGasUsedRatio": [
+          0.0
+        ],
+        "oldestBlock": "0x2874d7c",
+        "reward": [
+          [
+            "0x77465ce0"
+          ]
+        ]
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_getLogs",
+      "params": [
+        {
+          "fromBlock": "0x2874d7c",
+          "toBlock": "0x2874d7c",
+          "address": "0x0000000000000000000000000000000000000000"
+        }
+      ],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1170.7055919978302,
+      "result": [],
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "eth_getBalance",
+      "params": [
+        "0x1",
+        "0x2874d7c"
+      ],
+      "ok": false,
+      "http_status": 200,
+      "latency_ms": 3348.2266790015274,
+      "result": null,
+      "error": {
+        "code": -32602,
+        "message": "Invalid params",
+        "data": "odd number of digits at line 1 column 5"
+      },
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "admin_nodeInfo",
+      "params": [],
+      "ok": false,
+      "http_status": 400,
+      "latency_ms": 1274.075391000224,
+      "result": null,
+      "error": {
+        "code": -32604,
+        "message": "this request method is not supported"
+      },
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "admin_peers",
+      "params": [],
+      "ok": false,
+      "http_status": 400,
+      "latency_ms": 1047.1474949990807,
+      "result": null,
+      "error": {
+        "code": -32604,
+        "message": "this request method is not supported"
+      },
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "debug_getBadBlocks",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 792.588997999701,
+      "result": {
+        "bad_block_count": 0
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "debug_traceTransaction",
+      "params": [
+        "0x0000000000000000000000000000000000000000000000000000000000000000",
+        {}
+      ],
+      "ok": false,
+      "http_status": 200,
+      "latency_ms": 1027.9965970003104,
+      "result": null,
+      "error": {
+        "code": -32001,
+        "message": "transaction not found"
+      },
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.quicknode.testnet.arc.network",
+      "method": "txpool_status",
+      "params": [],
+      "ok": false,
+      "http_status": 400,
+      "latency_ms": 1862.202394000633,
+      "result": null,
+      "error": {
+        "code": -32604,
+        "message": "this request method is not supported"
+      },
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "admin_nodeInfo",
+      "params": [],
+      "ok": false,
+      "http_status": 400,
+      "latency_ms": 1283.9743960030319,
+      "result": null,
+      "error": {
+        "code": -32604,
+        "message": "this request method is not supported"
+      },
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "admin_peers",
+      "params": [],
+      "ok": false,
+      "http_status": 400,
+      "latency_ms": 1271.6965959989466,
+      "result": null,
+      "error": {
+        "code": -32604,
+        "message": "this request method is not supported"
+      },
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "debug_getBadBlocks",
+      "params": [],
+      "ok": true,
+      "http_status": 200,
+      "latency_ms": 1133.8724970009935,
+      "result": {
+        "bad_block_count": 0
+      },
+      "error": null,
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "debug_traceTransaction",
+      "params": [
+        "0x0000000000000000000000000000000000000000000000000000000000000000",
+        {}
+      ],
+      "ok": false,
+      "http_status": 200,
+      "latency_ms": 1127.4666970020917,
+      "result": null,
+      "error": {
+        "code": -32001,
+        "message": "transaction not found"
+      },
+      "transport_error": ""
+    },
+    {
+      "endpoint": "https://rpc.testnet.arc.network",
+      "method": "txpool_status",
+      "params": [],
+      "ok": false,
+      "http_status": 400,
+      "latency_ms": 1481.4999959999113,
+      "result": null,
+      "error": {
+        "code": -32604,
+        "message": "this request method is not supported"
+      },
+      "transport_error": ""
+    }
+  ],
+  "findings": [
+    {
+      "check": "arc-rpc-debug-method-exposure",
+      "severity": "high",
+      "title": "Public Arc RPC endpoint accepts debug namespace method",
+      "evidence": "https://rpc.quicknode.testnet.arc.network debug_getBadBlocks accepted (result={'bad_block_count': 0}), https://rpc.quicknode.testnet.arc.network debug_traceTransaction accepted (error={'code': -32001, 'message': 'transaction not found'}), https://rpc.testnet.arc.network debug_getBadBlocks accepted (result={'bad_block_count': 0}), https://rpc.testnet.arc.network debug_traceTransaction accepted (error={'code': -32001, 'message': 'transaction not found'})",
+      "recommendation": "Block debug namespace methods on public unauthenticated RPC endpoints or move them behind authenticated/private infrastructure. Trace methods can become availability/cost risks even when read-only.",
+      "category": "requires chaining",
+      "confidence": "high",
+      "confidence_score": 0.88,
+      "exploitability": "conditional",
+      "cwe": [],
+      "owasp": [],
+      "bugcrowd_vrt": null,
+      "reproducibility": "single observation; manually confirm before reporting",
+      "false_positive_notes": "The proof did not trace a real transaction or run load; it only confirmed method routing with a fake transaction hash and a zero-result debug method.",
+      "requires_chaining": false,
+      "remediation_effort": "medium",
+      "references": [],
+      "metadata": {},
+      "finding_type": "observation",
+      "curl_command": null
+    },
+    {
+      "check": "arc-rpc-sensitive-modules",
+      "severity": "high",
+      "title": "Public RPC endpoint reports sensitive modules enabled",
+      "evidence": "https://rpc.quicknode.testnet.arc.network: admin, debug, https://rpc.testnet.arc.network: admin, debug",
+      "recommendation": "Ensure admin/debug/personal/miner/engine methods are not exposed on public RPC endpoints; verify method-level blocking manually before reporting.",
+      "category": "requires chaining",
+      "confidence": "high",
+      "confidence_score": 0.82,
+      "exploitability": "conditional",
+      "cwe": [],
+      "owasp": [],
+      "bugcrowd_vrt": null,
+      "reproducibility": "single observation; manually confirm before reporting",
+      "false_positive_notes": "",
+      "requires_chaining": false,
+      "remediation_effort": "medium",
+      "references": [],
+      "metadata": {},
+      "finding_type": "observation",
+      "curl_command": null
+    },
+    {
+      "check": "arc-rpc-error-consistency",
+      "severity": "low",
+      "title": "Arc RPC providers returned inconsistent eth_getBalance errors",
+      "evidence": "https://rpc.drpc.testnet.arc.network: error={\"code\": -32601, \"message\": \"json: cannot unmarshal hex string of odd length into Go value of type common.Address\"}, https://rpc.quicknode.testnet.arc.network: error={\"code\": -32602, \"data\": \"odd number of digits at line 1 column 5\", \"message\": \"Invalid params\"}, https://rpc.blockdaemon.testnet.arc.network: error={\"code\": -32602, \"data\": \"odd number of digits at line 1 column 5\", \"message\": \"Invalid params\"}, https://rpc.testnet.arc.network: error={\"code\": -32602, \"data\": \"odd number of digits at line 1 column 5\", \"message\": \"Invalid params\"}",
+      "recommendation": "Review provider gateway normalization. Error inconsistency is usually low impact unless it causes client logic divergence.",
+      "category": "hardening issue",
+      "confidence": "medium",
+      "confidence_score": 0.58,
+      "exploitability": "conditional",
+      "cwe": [],
+      "owasp": [],
+      "bugcrowd_vrt": null,
+      "reproducibility": "single observation; manually confirm before reporting",
+      "false_positive_notes": "",
+      "requires_chaining": false,
+      "remediation_effort": "medium",
+      "references": [],
+      "metadata": {
+        "method": "eth_getBalance",
+        "params": "[\"0x1\", \"0x2874d7c\"]"
+      },
+      "finding_type": "observation",
+      "curl_command": null
+    }
+  ],
+  "notes": [
+    "Only read-only JSON-RPC methods were called.",
+    "No transactions, range-heavy log queries, or resource-exhaustion tests were sent.",
+    "Provider drift findings should be repeated before submission because testnet blocks move quickly.",
+    "Sensitive module verification was enabled for admin_nodeInfo/admin_peers, debug_getBadBlocks, debug_traceTransaction with a fake hash, and txpool_status; results are summarized.",
+    "No real transaction was traced and no block-level trace method was called."
+  ]
+}

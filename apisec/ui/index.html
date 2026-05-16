@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>apisec GUI</title>
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="workspace" aria-labelledby="screen-title">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">apisec</p>
+          <h1 id="screen-title">Bug bounty web review</h1>
+        </div>
+        <div class="status-pill" id="serverStatus">Local</div>
+      </header>
+
+      <div class="layout">
+        <form id="scanForm" class="panel form-panel">
+          <div class="field-grid">
+            <label>
+              <span>Programa bug bounty</span>
+              <input name="program_name" autocomplete="off" placeholder="HackerOne, Bugcrowd, programa interno">
+            </label>
+            <label>
+              <span>URL do programa</span>
+              <input name="program_url" autocomplete="off" placeholder="https://...">
+            </label>
+          </div>
+
+          <div class="field-grid">
+            <label>
+              <span>Target / dominio base</span>
+              <input name="target" id="targetInput" required autocomplete="off" placeholder="example.com ou https://example.com">
+            </label>
+            <label>
+              <span>Dominio para wildcard</span>
+              <input name="base_domain" id="baseDomainInput" autocomplete="off" placeholder="example.com">
+            </label>
+          </div>
+
+          <div class="checks">
+            <div class="section-label">Testes</div>
+            <label><input type="checkbox" name="checks" value="headers" checked> Headers</label>
+            <label><input type="checkbox" name="checks" value="cookies" checked> Cookies</label>
+            <label><input type="checkbox" name="checks" value="cors" checked> CORS</label>
+            <label><input type="checkbox" name="checks" value="tls" checked> TLS</label>
+            <label><input type="checkbox" name="checks" value="content" checked> Conteudo</label>
+            <label><input type="checkbox" name="checks" value="cache" checked> Cache</label>
+            <label><input type="checkbox" name="checks" value="methods" checked> Metodos</label>
+            <label><input type="checkbox" name="checks" value="debug" checked> Debug</label>
+            <label><input type="checkbox" name="checks" value="sqli" checked> SQLi</label>
+          </div>
+
+          <div class="profile-row">
+            <label class="profile-select">
+              <span>Modo de varredura</span>
+              <select name="profile" id="profileSelect" aria-describedby="profileDescription">
+                <option value="low-noise" selected>Recomendado - bug bounty web</option>
+                <option value="passive">Passivo - minimo ruido</option>
+                <option value="auth-review">Com login - revisao autenticada</option>
+                <option value="api-bac">API/BAC - mais cauteloso</option>
+              </select>
+            </label>
+            <div class="profile-help" id="profileDescription">
+              <strong id="profileHelpTitle">Recomendado - bug bounty web</strong>
+              <p id="profileHelpText">Equilibrado para alvo autorizado: headers, cookies, CORS, TLS, conteudo, cache, metodos, debug e SQLi GET com baixo volume de requisicoes.</p>
+            </div>
+          </div>
+
+          <div class="field-grid compact scan-limits">
+            <label>
+              <span>Timeout</span>
+              <input type="number" name="timeout" value="10" min="1" max="60" step="1">
+            </label>
+            <label>
+              <span>Orcamento req.</span>
+              <input type="number" name="request_budget" value="80" min="1" max="1000" step="1">
+            </label>
+            <label>
+              <span>Max subdominios</span>
+              <input type="number" name="max_subdomains" value="10" min="0" max="50" step="1">
+            </label>
+          </div>
+
+          <div class="audit-box">
+            <div class="section-label">Auditoria ampliada</div>
+            <label class="toggle strong">
+              <input type="checkbox" name="enable_audit" checked>
+              <span>Crawler leve + inventario JS + parametros</span>
+            </label>
+            <label class="toggle strong">
+              <input type="checkbox" name="audit_rigorous" checked>
+              <span>Modo rigoroso</span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" name="audit_analyze_js" checked>
+              <span>Analisar JavaScript</span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" name="audit_probe_params" checked>
+              <span>Probar reflexao com marcador benigno</span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" name="audit_probe_sqli" checked>
+              <span>Probar SQL injection em parametros GET</span>
+            </label>
+            <label class="toggle strong">
+              <input type="checkbox" name="audit_auto_fuzz" checked>
+              <span>Auto fuzz se nao achar vulnerabilidade confirmada</span>
+            </label>
+            <label class="toggle strong">
+              <input type="checkbox" name="audit_api_focus" checked>
+              <span>Foco API real: auth, JWT, OAuth, IDOR, reset, upload, race, privilege</span>
+            </label>
+            <label class="toggle strong">
+              <input type="checkbox" name="audit_critical_focus" checked>
+              <span>Foco critico: auth bypass, logs, AI logs, DAST/RCE, SQLi</span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" name="audit_fingerprint" checked>
+              <span>Fingerprint passivo</span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" name="audit_history">
+              <span>Wayback historico</span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" name="audit_response_diff">
+              <span>Diff de respostas</span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" name="audit_api_mode">
+              <span>Foco API</span>
+            </label>
+            <div class="field-grid compact audit-limits">
+              <label>
+                <span>Depth crawl</span>
+                <input type="number" name="audit_max_depth" value="2" min="0" max="4" step="1">
+              </label>
+              <label>
+                <span>URLs crawl</span>
+                <input type="number" name="audit_max_urls" value="40" min="1" max="300" step="1">
+              </label>
+              <label>
+                <span>Fuzz fallback</span>
+                <input type="number" name="audit_max_auto_fuzz_probes" value="30" min="0" max="100" step="1">
+              </label>
+              <label>
+                <span>Critico GET</span>
+                <input type="number" name="audit_max_critical_probes" value="20" min="0" max="100" step="1">
+              </label>
+            </div>
+          </div>
+
+          <div class="advanced-box">
+            <div class="section-label">Plano avancado seguro</div>
+            <label class="toggle strong">
+              <input type="checkbox" name="enable_advanced_plan" checked>
+              <span>Gerar API/OOB/IDOR/recon/fuzzing/chains/compliance</span>
+            </label>
+            <div class="advanced-help">
+              <p><strong>O que isso faz:</strong> cria um plano extra de revisao segura para API real: auth, JWT/OAuth, IDOR/BOLA, reset password, upload, race, privilege escalation, business logic, endpoints historicos, fuzzing leve, chains e compliance.</p>
+              <p><strong>Importante:</strong> os campos abaixo nao sao o alvo. Se voce nao tiver um dominio OOB ou arquivo OpenAPI, deixe os dois vazios.</p>
+            </div>
+            <div class="field-grid compact advanced-fields">
+              <label>
+                <span>Dominio OOB opcional</span>
+                <input name="advanced_oob_domain" autocomplete="off" placeholder="ex: abc123.oast.me ou canary.interactsh.com">
+                <small>Use apenas um dominio/canary seu para receber callbacks OOB. Nao coloque o alvo aqui.</small>
+              </label>
+              <label>
+                <span>OpenAPI local opcional</span>
+                <input name="advanced_openapi_spec" autocomplete="off" placeholder="ex: /home/vh/alvo/openapi.yaml">
+                <small>Caminho de arquivo local .yaml/.json da API. Nao e URL do site.</small>
+              </label>
+            </div>
+          </div>
+
+          <div class="split">
+            <label class="toggle">
+              <input type="checkbox" name="include_subdomains" id="includeSubs">
+              <span>Incluir subdominios</span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" name="subdomains_authorized" id="subsAuth">
+              <span>Wildcard autorizado</span>
+            </label>
+          </div>
+
+          <label>
+            <span>Subdominios manuais</span>
+            <textarea name="manual_subdomains" rows="4" placeholder="api.example.com&#10;app.example.com"></textarea>
+          </label>
+
+          <div class="confirm-box">
+            <label class="toggle strong">
+              <input type="checkbox" name="authorized" id="authCheck" required>
+              <span>Confirmo que tenho autorizacao explicita para testar este alvo.</span>
+            </label>
+            <label class="toggle">
+              <input type="checkbox" name="create_bundle" checked>
+              <span>Gerar pacote privado do relatorio</span>
+            </label>
+          </div>
+
+          <div class="actions">
+            <button type="submit" id="submitBtn">Iniciar em background</button>
+            <p id="formError" class="error" role="alert"></p>
+          </div>
+        </form>
+
+        <aside class="panel run-panel">
+          <div class="run-head">
+            <div>
+              <p class="eyebrow">Execucao</p>
+              <h2 id="jobTitle">Nenhum job iniciado</h2>
+            </div>
+            <span id="jobState" class="state idle">idle</span>
+          </div>
+
+          <div class="progress-wrap" aria-label="Progresso do job">
+            <div id="progressBar" class="progress-bar"></div>
+          </div>
+
+          <div class="metrics">
+            <div><span>Alvos</span><strong id="metricTargets">0</strong></div>
+            <div><span>Findings</span><strong id="metricFindings">0</strong></div>
+            <div><span>Erros</span><strong id="metricErrors">0</strong></div>
+          </div>
+
+          <div class="artifact-list" id="artifactList"></div>
+
+          <pre id="jobLog" class="job-log">Aguardando configuracao.</pre>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
